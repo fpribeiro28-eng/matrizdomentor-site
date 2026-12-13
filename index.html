@@ -3,189 +3,546 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Matriz do Mentor · Empresa de Agentes</title>
-<meta name="claude:search" content="Página de vendas de um produto para consultores e mentores que montam a própria empresa com uma diretoria de agentes de IA, em 10 etapas guiadas. Mostra um organograma que acende cargo a cargo, as etapas, o que vem no pacote, para quem é, preço, garantia e perguntas frequentes. Parecida com uma landing page de lançamento de infoproduto.">
+<title>Matriz do Mentor · A empresa de uma pessoa só agora tem diretoria</title>
+<meta name="description" content="25 cargos de IA no seu Claude, com o nome da sua empresa no organograma. Eles preparam o trabalho, você aprova. R$ 497, pagamento único, 7 dias de garantia.">
+<meta name="claude:search" content="Página de vendas longa e interativa da Matriz do Mentor: organograma personalizado com o nome da empresa do visitante, simulador de um dia por nicho, explorador de 25 cargos, etapas da fundação, comparação de caminhos, preço e perguntas frequentes.">
 <!-- Meta Pixel · Matriz do Mentor -->
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1815192942894942');fbq('track','PageView');</script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1815192942894942&ev=PageView&noscript=1"/></noscript>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 /* VOICE: direto, de quem já geriu muita empresa; sem promessa de faturamento.
-   IDEA: um organograma de empresa, o documento que diz quem é dono de cada função.
-   PICTURE: o organograma com o nome do cliente no topo, cargos acendendo na ordem das etapas.
-   COLOUR and TYPE: tabela de horários suíça: branco, preto, vermelho sinal; Archivo larga 800 nos títulos.
-   LAYOUT: borda esquerda rígida, números grandes pendurados, régua grossa no topo de cada bloco. */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mut:light-dark(#5b5b5b,#a9a9a9);--line:light-dark(#111,#f2f2f2);--soft:light-dark(#efefef,#1c1c1c);--red:#e4002b;--off:light-dark(#d9d9d9,#3a3a3a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
-h1,h2{font-family:Archivo,system-ui,sans-serif;font-stretch:112%;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
-h2{font-size:clamp(28px,4vw,44px)}p{margin:0 0 14px;max-width:62ch}
-.band{padding:clamp(32px,5vw,72px) max(5vw,16px);border-top:6px solid var(--line)}.in{max-width:1240px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;border-radius:2px;font-size:17px}
-.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.small{font-size:14px;color:var(--mut)}
+   IDEA: o organograma é o documento que diz quem é dono de cada função; o visitante vê a própria empresa nele.
+   COLOUR/TYPE: preto, branco, vermelho sinal; Archivo larga nos títulos, mono para horários e comandos. */
+:root{--bg:#fff;--ink:#0d0d0d;--mut:#5d5d5d;--line:#0d0d0d;--soft:#f2f2f0;--off:#d6d6d3;--red:#e4002b;--ok:#13824a;--dk:#0d0d0d;--dk2:#1b1b1b;--dkm:#9b9b9b;
+  --f:Archivo,system-ui,sans-serif;--m:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--f);font-stretch:118%;font-weight:850;line-height:1.02;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,5vw,60px)}h3{font-size:20px;font-stretch:105%;font-weight:750;line-height:1.2}
+p{margin:0 0 14px;max-width:64ch}a{color:inherit}
+.r{color:var(--red)}.mono{font-family:var(--m);font-size:12px;letter-spacing:.04em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,8vw,120px) 0;border-top:6px solid var(--line)}
+.kick{font-family:var(--m);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:14px;display:block}
+.lede{font-size:19px;color:var(--mut);margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;border-radius:2px;font-size:17px;border:0;cursor:pointer;font-family:var(--f)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.small{font-size:14px;color:var(--mut)}
+.dark{background:var(--dk);color:#f3f3f3;border-top-color:var(--dk)}.dark .lede,.dark .small{color:var(--dkm)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* top */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--off)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:60px;gap:16px}
+.brand{font-weight:850;font-stretch:118%;letter-spacing:-.01em;text-decoration:none}.brand i{font-style:normal;color:var(--red)}
+.top nav{display:flex;gap:22px;font-size:15px;font-weight:600}.top nav a{text-decoration:none}
+.top .btn{min-height:40px;padding:0 16px;font-size:14px}
+@media(max-width:860px){.top nav{display:none}}
 </style>
 </head>
 <body>
 
-<style>
-.top{display:flex;justify-content:space-between;align-items:center;padding:14px max(5vw,16px);font-weight:600}
-.top a{color:var(--ink)}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(24px,4vw,48px)}
-.hero h1{font-size:clamp(34px,5vw,54px)}
-.hero .lead{font-size:19px;margin:18px 0 26px}
-.fig{position:relative;aspect-ratio:1.15}.fig svg{position:absolute;inset:0;width:100%;height:100%}
-.fig .tag{position:absolute;right:0;bottom:-24px;font-size:13px;color:var(--mut)}
-.box{fill:var(--bg);stroke:var(--off);stroke-width:1.5}
-.box.on{stroke:var(--line);stroke-width:2}.box.lit{fill:var(--red);stroke:var(--red)}
-.lbl{font:600 12px Archivo,sans-serif;fill:var(--mut)}.lbl.on{fill:var(--ink)}.lbl.lit{fill:#fff}
-.wire{stroke:var(--off);stroke-width:1.5;fill:none}
-.nm{font:800 15px Archivo,sans-serif;fill:#fff}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.fig{order:2}}
-</style>
-<header class="top"><span>Matriz do Mentor</span><a href="#preco">R$ 497</a></header>
-<section class="band hero in" style="border-top:0;padding-inline:max(5vw,16px)">
-  <div>
-    <h1>Sua consultoria montada por uma diretoria de IA, com o seu nome no organograma.</h1>
-    <p class="lead">10 etapas guiadas. A cada etapa aprovada nasce um cargo feito com os seus dados: Instagram, LinkedIn, e-mail frio, planejamento. No fim, 25 cargos trabalhando para a sua empresa.</p>
-    <a class="btn" href="#preco">Quero montar a minha empresa</a>
-    <p class="small" style="margin-top:12px">R$ 497 ou 12x · 7 dias de garantia · requer Claude Pro</p>
-  </div>
-  <div class="fig" aria-label="Organograma com o nome da empresa no topo e cargos acendendo conforme as etapas avançam"><svg id="org" viewBox="0 0 560 486"></svg><span class="tag">Empresa de exemplo</span></div>
-</section>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#">Matriz <i>do</i> Mentor</a>
+  <nav><a href="#dia">Um dia</a><a href="#decide">Quem decide</a><a href="#etapas">Etapas</a><a href="#cargos">Cargos</a><a href="#faq">Dúvidas</a></nav>
+  <a class="btn" href="#preco">R$ 497</a>
+</div></header>
 
+<!-- HERO -->
 <style>
-.prob{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
-.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:8px}
-.roles div{padding:14px;background:var(--soft);font-weight:600}.roles span{display:block;font-weight:400;font-size:14px;color:var(--mut)}
-@media(max-width:760px){.prob{grid-template-columns:1fr}}
+.hero{padding:clamp(32px,5vw,64px) 0 clamp(48px,6vw,84px);background:var(--dk);color:#f3f3f3}
+.hero .lede{color:#b9b9b9}.hero .small{color:#8d8d8d}.hero .btn.ghost{color:#fff;border-color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(38px,5.2vw,68px)}
+.nameq{margin:24px 0 20px;padding:16px;border:2px solid var(--red);background:#161616;max-width:520px}
+.nameq label{display:block;font-weight:700;font-size:15px;margin-bottom:8px}
+.nameq input{width:100%;font:700 20px var(--f);padding:12px 14px;border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:2px}
+.nameq small{display:block;margin-top:8px;color:#8d8d8d;font-size:13px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.stage{position:relative}
+.stage svg{width:100%;height:auto;display:block}
+.o-box{fill:#141414;stroke:#333;stroke-width:1.4;transition:fill .35s,stroke .35s}
+.o-box.on{stroke:#f3f3f3;stroke-width:1.6}.o-box.lit{fill:var(--red);stroke:var(--red)}
+.o-lb{font:600 11px var(--f);fill:#5a5a5a;transition:fill .35s}.o-lb.on{fill:#f3f3f3}.o-lb.lit{fill:#fff}
+.o-w{stroke:#3a3a3a;stroke-width:1.4;fill:none}
+.o-top{font:850 17px var(--f);font-stretch:118%;fill:#fff}
+.o-sub{font:500 10px var(--m);fill:#bdbdbd;letter-spacing:.08em}
+.toast{position:absolute;background:#fff;color:#0d0d0d;border:2px solid #fff;padding:12px 14px;box-shadow:8px 8px 0 var(--red);font-size:14px;width:min(270px,62%);opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.toast.show{opacity:1;transform:none}.toast b{display:block;font-size:11px;font-family:var(--m);letter-spacing:.08em;color:var(--red);text-transform:uppercase;margin-bottom:4px}
+.toast .row{display:flex;gap:8px;margin-top:10px}.toast button{font:700 13px var(--f);border:0;padding:8px 12px;cursor:pointer;border-radius:2px}
+.t1{left:-6%;bottom:-2%}.t2{right:-4%;bottom:14%}
+.count{display:flex;gap:18px;margin-top:10px;font-family:var(--m);font-size:12px;color:#8d8d8d}
+.count b{color:#fff;font-size:13px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:18px}.hero .wrap>div:first-child{display:contents}.hero .kick{order:1}.hero h1{order:2}.hero .lede{order:3}.stage{order:4;margin:6px 0 30px}.nameq{order:5;margin-top:0}.cta-row{order:6}.hero .wrap>div:first-child>.small{order:7}.t1{left:0;bottom:-14%;width:64%}.t2{display:none}}
 </style>
-<section class="band"><div class="in prob">
+<section class="hero"><div class="wrap">
   <div>
-    <h2>Consultor sozinho não é uma empresa. É um cargo.</h2>
+    <span class="kick">Para consultores e mentores</span>
+    <h1>A empresa de uma pessoa só agora tem <span class="r">diretoria.</span></h1>
+    <p class="lede">25 cargos de IA dentro do seu Claude, montados com os seus dados em 10 etapas guiadas. Eles preparam o trabalho de marketing, comercial, financeiro e entrega. Quem aprova é você.</p>
+    <div class="nameq">
+      <label for="nm">Escreva o nome da sua empresa e veja a sua diretoria nascer</label>
+      <input id="nm" maxlength="34" placeholder="Ex.: Carla Mendes Consultoria" autocomplete="organization">
+      <small>Fica só no seu navegador. Nada é enviado.</small>
+    </div>
+    <div class="cta-row">
+      <a class="btn" href="#preco">Quero a minha diretoria</a>
+      <a class="btn ghost" href="#dia">Simular um dia</a>
+    </div>
+    <p class="small" style="margin-top:14px">R$ 497 ou 12x · pagamento único · 7 dias de garantia · requer Claude Pro</p>
+  </div>
+  <div class="stage" aria-label="Organograma com o nome da sua empresa no topo e cargos acendendo conforme as etapas avançam">
+    <svg id="org" viewBox="0 0 600 540"></svg>
+    <div class="toast t1" id="t1"><b>COO · 08:02</b>Bom dia. O time preparou 5 itens para você hoje. Nada sai sem o seu sim.</div>
+    <div class="toast t2" id="t2"><b>SDR Instagram pede aprovação</b>"Vi que você comentou no post sobre caixa. Posso te mandar o diagnóstico?"<div class="row"><button style="background:var(--ok);color:#fff">Aprovar</button><button style="background:var(--soft)">Pedir ajuste</button></div></div>
+    <div class="count"><span>etapa <b id="cE">1</b>/10</span><span><b id="cC">0</b> de 25 cargos trabalhando</span></div>
+  </div>
+</div></section>
+
+<!-- NUMBERS -->
+<style>
+.nums{background:var(--red);color:#fff;padding:34px 0}
+.nums .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.nums div b{display:block;font:850 clamp(34px,4.5vw,56px)/1 var(--f);font-stretch:118%}
+.nums div span{font-size:14px;color:#ffe3e8}
+.nums div:last-child b{color:#0d0d0d}
+@media(max-width:760px){.nums .wrap{grid-template-columns:repeat(2,1fr)}.nums div:last-child{grid-column:1/-1}}
+</style>
+<section class="nums"><div class="wrap">
+  <div><b>25</b><span>cargos com função escrita</span></div>
+  <div><b>10</b><span>etapas guiadas de fundação</span></div>
+  <div><b>75</b><span>entregas definidas, 3 por cargo</span></div>
+  <div><b>7</b><span>documentos da sua empresa</span></div>
+  <div><b>1</b><span>clique final em tudo: o seu</span></div>
+</div></section>
+
+<!-- PROBLEM -->
+<style>
+.prob{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tabs button{font:650 15px var(--f);min-height:44px;padding:0 18px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;border-radius:999px}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff}
+.ba{border:2px solid var(--ink)}
+.ba>div{padding:22px 24px}.ba>div+div{border-top:2px solid var(--ink);background:var(--soft)}
+.ba h3{font-size:12px;font-family:var(--m);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px;font-weight:500}
+.ba .aft h3{color:var(--red)}.ba p{margin:0}
+.punch{font-weight:750;font-size:21px;margin-top:22px;max-width:30ch}
+@media(max-width:860px){.prob{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="wrap prob">
+  <div>
+    <span class="kick">O problema</span>
+    <h2>Você já usa IA. E continua fazendo tudo.</h2>
+    <p class="lede">Abre o chat, explica de novo quem é o seu cliente, cola o contexto, corrige o texto genérico, lembra o que ficou pendente. Na outra semana, começa do zero.</p>
+    <p class="punch">IA que só trabalha quando você pede é ferramenta. Empresa é quando cada função tem dono.</p>
   </div>
   <div>
-    <p>Você vende, entrega, posta, prospecta e cobra. Planeja quando sobra tempo. O teto não é de mercado, é de horas.</p>
-    <p>Empresa é quando cada função tem dono. Esse dono não precisa ser alguém contratado: pode ser um agente de IA que conhece o seu cliente, a sua oferta e o jeito como você fala.</p>
-    <div class="roles">
-      <div>Direção<span>CEO, COO, CMO e Diretor Comercial</span></div><div>Planejamento<span>cliente ideal, produto, marca</span></div>
-      <div>Marketing<span>voz, copy, social, anúncios, vídeo</span></div><div>Comercial<span>vendas, Instagram, LinkedIn, e-mail</span></div>
+    <p style="font-weight:700;margin-bottom:12px">O que mais toma o seu tempo?</p>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="ba" id="ba" role="tabpanel" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<!-- DAY SIM -->
+<style>
+#dia{background:var(--soft)}
+.sim-head{display:flex;justify-content:space-between;gap:24px;align-items:end;flex-wrap:wrap}
+.niche{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 18px}
+.niche button{font:600 14px var(--f);min-height:40px;padding:0 16px;border:1.5px solid var(--off);background:#fff;color:var(--ink);border-radius:999px;cursor:pointer}
+.niche button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.app{display:grid;grid-template-columns:250px minmax(0,1fr);background:#fff;border:2px solid var(--ink);box-shadow:12px 12px 0 var(--ink);min-height:560px}
+.side{border-right:2px solid var(--ink);padding:18px 0;background:#fafaf8}
+.side .co{padding:0 18px 14px;border-bottom:1px solid var(--off);margin-bottom:8px}
+.side .co b{display:block;font-weight:850;font-stretch:115%;font-size:17px;line-height:1.15}
+.side .co span{font-family:var(--m);font-size:11px;color:var(--mut)}
+.side ul{list-style:none;margin:0;padding:0}
+.side li{padding:9px 18px;display:flex;gap:10px;align-items:flex-start;font-size:14px;font-weight:600;cursor:pointer}
+.side li:hover{background:var(--soft)}
+.side li i{width:10px;height:10px;border-radius:50%;margin-top:5px;flex:none;background:var(--off)}
+.side li small{display:block;font-weight:500;font-size:12px}
+.side li.wait i{background:var(--red)}.side li.wait small{color:var(--red)}
+.side li.ok i{background:var(--ok)}.side li.ok small{color:var(--ok)}
+.side li.del i{background:var(--ink)}.side li.del small{color:var(--mut)}
+.main{display:flex;flex-direction:column;min-width:0}
+.bar{display:flex;gap:4px;padding:12px 18px;border-bottom:1px solid var(--off);align-items:center}
+.bar button{font:600 14px var(--f);border:0;background:none;padding:8px 12px;cursor:pointer;color:var(--mut);border-radius:2px}
+.bar button[aria-selected=true]{background:var(--ink);color:#fff}
+.bar .sp{flex:1}.bar .left{font-family:var(--m);font-size:12px;color:var(--red)}
+.feed{padding:8px 22px 22px;overflow:auto;max-height:640px}
+.item{padding:18px 0;border-bottom:1px solid var(--off);display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px}
+.item .dot{width:28px;height:28px;border-radius:2px;background:var(--ink);color:#fff;font:800 11px var(--f);display:grid;place-items:center}
+.item h4{margin:0 0 4px;font-size:15px}.item h4 span{font-family:var(--m);font-weight:500;font-size:11px;color:var(--mut);margin-left:8px}
+.item p{margin:0 0 10px;font-size:15px}
+.kpis{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.kpis div{background:var(--soft);padding:8px 12px;min-width:92px}.kpis b{display:block;font-size:20px;font-weight:850}.kpis span{font-size:12px;color:var(--mut)}
+.kpis .warn b{color:var(--red)}
+.lst{margin:0 0 12px;padding:0;list-style:none}.lst li{display:flex;justify-content:space-between;gap:12px;font-size:14px;padding:6px 0;border-top:1px dashed var(--off)}.lst li em{font-style:normal;font-family:var(--m);font-size:12px;color:var(--mut);white-space:nowrap}
+.acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.acts button{font:700 14px var(--f);min-height:38px;padding:0 14px;border:0;border-radius:2px;cursor:pointer}
+.a-ok{background:var(--ok);color:#fff}.a-adj{background:var(--soft);color:var(--ink)}.a-open{background:none;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.acts .done{background:var(--off);color:var(--mut);cursor:default}
+.draft{display:none;margin-top:12px;border-left:3px solid var(--red);background:var(--soft);padding:12px 14px;font-size:14px;white-space:pre-line}
+.draft.open{display:block}
+.adjnote{display:none;margin-top:10px;font-size:13px;color:var(--mut)}.adjnote.open{display:block}
+.qs{display:flex;flex-wrap:wrap;gap:8px;padding:14px 22px;border-top:1px solid var(--off);margin-top:auto}
+.qs button{font:600 13px var(--f);border:1.5px solid var(--off);background:#fff;padding:8px 12px;border-radius:999px;cursor:pointer}
+.ans{padding:0 22px 16px;font-size:14px;display:none}.ans.open{display:block}
+.ans div{background:var(--ink);color:#fff;padding:12px 14px;border-radius:2px}
+.endday{padding:22px;background:var(--ink);color:#fff;display:none}.endday.open{display:block}
+.endday b{color:var(--red)}
+@media(max-width:860px){.app{grid-template-columns:1fr}.side{border-right:0;border-bottom:2px solid var(--ink);padding:12px 0}.side ul{display:flex;overflow-x:auto;gap:4px;padding:0 12px}.side li{flex:none;padding:8px 10px;border:1px solid var(--off);border-radius:2px}.side .co{border:0;padding-bottom:8px}}
+</style>
+<section class="band" id="dia"><div class="wrap">
+  <div class="sim-head">
+    <div><span class="kick">Simulador</span><h2>Um dia na sua empresa.</h2>
+    <p class="lede">Escolha um negócio parecido com o seu. Abra as entregas, peça ajuste, aprove. É assim que fica a sua rotina.</p></div>
+    <p class="small" style="max-width:30ch"><b>Simulação com dados fictícios.</b> Nenhuma ação aqui sai desta página.</p>
+  </div>
+  <div class="niche" id="niche" role="group" aria-label="Escolha o tipo de negócio"></div>
+  <div class="app">
+    <aside class="side"><div class="co"><b id="coName">Carla Mendes Consultoria</b><span id="coDesc">consultoria financeira</span></div><ul id="team"></ul></aside>
+    <div class="main">
+      <div class="bar" role="tablist"><button data-v="hoje" aria-selected="true">Hoje</button><button data-v="semana">Semana</button><button data-v="mes">Mês</button><span class="sp"></span><span class="left" id="left"></span></div>
+      <div class="feed" id="feed" aria-live="polite"></div>
+      <div class="endday" id="endday"></div>
+      <div class="ans" id="ans"><div></div></div>
+      <div class="qs" id="qs"></div>
     </div>
   </div>
 </div></section>
 
+<!-- WHO DECIDES -->
 <style>
-.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0 32px}
-.steps li{display:grid;grid-template-columns:3.2em 1fr;gap:12px;padding:14px 0;border-top:2px solid var(--line)}
-.steps b{font:800 34px/1 Archivo,sans-serif;font-stretch:112%;color:var(--red)}
-.steps strong{display:block}.steps span{font-size:15px;color:var(--mut)}
+.dec{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px)}
+.dcards{display:grid;gap:14px}
+.dcard{border:2px solid var(--ink);padding:20px 22px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px}
+.dcard .n{font:850 34px/1 var(--f);font-stretch:118%;color:var(--red)}
+.dcard p{margin:6px 0 0}
+.lines{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:34px;border:2px solid var(--ink)}
+.lines>div{padding:20px 22px}.lines>div+div{border-left:2px solid var(--ink);background:var(--ink);color:#fff}
+.lines h3{margin-bottom:10px}.lines ul{margin:0;padding-left:18px}.lines li{margin-bottom:7px;font-size:15px}
+.lines>div+div h3{color:var(--red)}
+@media(max-width:860px){.dec,.lines{grid-template-columns:1fr}.lines>div+div{border-left:0;border-top:2px solid var(--ink)}}
 </style>
-<section class="band"><div class="in">
+<section class="band" id="decide"><div class="wrap">
+  <div class="dec">
+    <div><span class="kick">Controle</span><h2>Quem confere? Quem decide?</h2>
+    <p class="lede">Agente que age sozinho no seu nome é risco, não ajuda. Na Matriz a regra vale para os 25 cargos, escrita dentro de cada um: eles preparam tudo até o último clique, e o último clique é seu.</p></div>
+    <div class="dcards">
+      <div class="dcard"><span class="n">1</span><div><h3>Você entrega o contexto uma vez</h3><p>Nas etapas de fundação você aprova quem é o seu cliente, o que vende, como fala. Todo cargo lê esses documentos antes de escrever qualquer linha.</p></div></div>
+      <div class="dcard"><span class="n">2</span><div><h3>Os cargos preparam e se conferem</h3><p>O Copy escreve, o Tom de Voz revisa, o CMO aprova a campanha. O Escudeiro audita o funil do comercial. Faltou dado, a pendência vem para você em vez de um número inventado.</p></div></div>
+      <div class="dcard"><span class="n">3</span><div><h3>Você aprova num lote só</h3><p>O que depende de você chega junto, uma vez por dia, com a recomendação de cada cargo. O resto segue andando.</p></div></div>
+    </div>
+  </div>
+  <div class="lines">
+    <div><h3>Os cargos fazem</h3><ul><li>pesquisam cliente, concorrência e mercado</li><li>escrevem posts, anúncios, mensagens, e-mails e propostas</li><li>planejam metas, verba e a semana</li><li>registram o funil e cobram o próximo passo de cada lead</li><li>fazem a conta do caixa antes de qualquer gasto</li></ul></div>
+    <div><h3>Só com o seu clique</h3><ul><li>publicar qualquer coisa</li><li>enviar mensagem a lead ou cliente</li><li>subir ou mudar campanha que gasta dinheiro</li><li>pagar, assinar ou mexer em conta</li><li>usar número, caso ou depoimento: só os reais, que você informou</li></ul></div>
+  </div>
+</div></section>
+
+<!-- STEPS -->
+<style>
+.steps-x{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:34px}
+.sl{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.sl li button{width:100%;text-align:left;display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;padding:13px 0;border:0;border-bottom:1px solid var(--off);background:none;cursor:pointer;font:600 16px var(--f);color:var(--ink)}
+.sl li button b{font:850 28px/1 var(--f);font-stretch:118%;color:var(--off)}
+.sl li button em{font-style:normal;font-family:var(--m);font-size:11px;color:var(--mut)}
+.sl li button[aria-current=true] b{color:var(--red)}.sl li button[aria-current=true]{background:var(--soft)}
+.sd{border:2px solid var(--ink);padding:26px;position:sticky;top:84px;align-self:start;background:#fff}
+.sd .doc{font-family:var(--m);font-size:12px;background:var(--ink);color:#fff;display:inline-block;padding:4px 8px;margin-bottom:14px}
+.sd h3{font-size:28px;font-stretch:118%;font-weight:850;margin-bottom:10px}
+.sd .born{margin-top:18px;border-top:1px solid var(--off);padding-top:14px}
+.sd .born span{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:13px;padding:5px 10px;margin:0 6px 6px 0}
+.prog{height:8px;background:var(--soft);margin-top:18px}.prog i{display:block;height:100%;background:var(--red);transition:width .4s}
+@media(max-width:860px){.steps-x{grid-template-columns:1fr}.sd{position:static}}
+</style>
+<section class="band" id="etapas"><div class="wrap">
+  <span class="kick">Fundação</span>
   <h2>Nada pula etapa. Por isso nada sai genérico.</h2>
-  <p style="margin-top:14px">Cada cargo só trabalha com o que o anterior aprovou. Quando o Social Media escreve, ele já sabe quem é o seu cliente, o que você vende e como você fala.</p>
-  <ol class="steps" id="steps"></ol>
+  <p class="lede">Cada etapa leva cerca de uma hora e termina num documento que você aprova. Só então a próxima abre, e os cargos que dependem dela nascem.</p>
+  <div class="steps-x"><ol class="sl" id="sl"></ol><div class="sd" id="sd" aria-live="polite"></div></div>
 </div></section>
 
+<!-- CARGOS -->
 <style>
-.get{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
-.get ul,.no ul{margin:0;padding-left:20px}.get li,.no li{margin-bottom:8px}
-@media(max-width:760px){.get{grid-template-columns:1fr}}
+.cx-head{display:flex;justify-content:space-between;gap:24px;align-items:end;flex-wrap:wrap}
+.cx-tools{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 16px;align-items:center}
+.cx-tools input{font:500 16px var(--f);padding:12px 14px;border:2px solid var(--ink);min-width:min(320px,100%);border-radius:2px}
+.cx-tools button{font:600 14px var(--f);min-height:42px;padding:0 14px;border:1.5px solid var(--off);background:#fff;border-radius:999px;cursor:pointer}
+.cx-tools button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cx-tools button sup{font-family:var(--m);font-size:10px;margin-left:4px}
+.cx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px;align-items:start}
+.cl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,46%),1fr));gap:8px;max-height:560px;overflow:auto;padding:2px}
+.cl button{text-align:left;padding:12px 14px;border:1.5px solid var(--off);background:#fff;cursor:pointer;border-radius:2px;font:650 15px var(--f);color:var(--ink);min-height:62px}
+.cl button small{display:block;font:500 11px var(--m);color:var(--mut);letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+.cl button[aria-pressed=true]{border-color:var(--red);box-shadow:inset 4px 0 0 var(--red)}
+.cp{border:2px solid var(--ink);background:var(--ink);color:#fff;padding:28px;position:sticky;top:84px}
+.cp .ar{font:500 12px var(--m);color:var(--red);letter-spacing:.1em;text-transform:uppercase}
+.cp h3{font-size:34px;font-stretch:118%;font-weight:850;margin:8px 0 12px;color:#fff}
+.cp .fr{font-size:19px;color:#eaeaea}
+.cp .meta{display:flex;gap:18px;flex-wrap:wrap;font:500 12px var(--m);color:var(--dkm);margin:16px 0}
+.cp .meta b{color:#fff}
+.cp ul{list-style:none;margin:0;padding:0;border-top:1px solid #333}.cp li{padding:10px 0;border-bottom:1px solid #333;font-size:15px}.cp li::before{content:"→ ";color:var(--red)}
+.cp code{font-family:var(--m);background:#222;padding:3px 7px;color:#fff}
+@media(max-width:860px){.cx{grid-template-columns:1fr}.cp{position:static;order:-1}.cl{max-height:none}}
 </style>
-<section class="band"><div class="in get">
-  <div>
-    <h2>O que você recebe</h2>
+<section class="band" id="cargos"><div class="wrap">
+  <div class="cx-head"><div><span class="kick">Explorador</span><h2>Conheça quem vai trabalhar para você.</h2>
+  <p class="lede">Cada cargo responde por uma frase e tem três entregas definidas. Procure pelo nome ou pelo que você precisa resolver.</p></div></div>
+  <div class="cx-tools"><input id="cq" placeholder="Busque: caixa, Instagram, proposta, preço..." aria-label="Buscar cargo"><span id="cf"></span></div>
+  <div class="cx"><div class="cl" id="cl"></div><div class="cp" id="cp" aria-live="polite"></div></div>
+</div></section>
+
+<!-- PROMPT -->
+<style>
+.pr{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:start}
+.pbox{border:2px solid #fff;padding:22px;background:var(--dk2)}
+.pbox select{font:600 15px var(--f);padding:10px 12px;border:0;background:#fff;color:var(--ink);border-radius:2px;margin-bottom:14px}
+.pbox pre{white-space:pre-wrap;font:500 14px/1.6 var(--m);margin:0 0 16px;color:#eee}
+.pbox .btn{min-height:46px}
+@media(max-width:860px){.pr{grid-template-columns:1fr}}
+</style>
+<section class="band dark"><div class="wrap pr">
+  <div><span class="kick">Primeiro dia</span><h2>O que você vai pedir no primeiro dia.</h2>
+  <p class="lede">Depois da instalação, você conversa em português. Nada de comando técnico. Este é o tipo de pedido que a sua diretoria entende de primeira.</p></div>
+  <div class="pbox">
+    <select id="ps" aria-label="Escolha uma área"></select>
+    <pre id="pt"></pre>
+    <button class="btn" id="pc">Copiar pedido</button> <span class="small" id="pok" style="margin-left:10px"></span>
   </div>
-  <div>
-    <ul>
-      <li><strong>Os 25 cargos</strong>, de CEO a prospecção por e-mail, que nascem conforme você avança.</li>
-      <li><strong>O painel da sua empresa</strong>, com o seu nome no topo: mostra a etapa liberada, o que já foi entregue e o esforço que virou empresa.</li>
-      <li><strong>As skills da sua empresa</strong>, geradas a cada etapa aprovada, com os seus documentos dentro.</li>
-      <li><strong>Espaço para crescer</strong>: sentiu falta de uma especialidade? Você adiciona um agente ou uma diretoria nova, feita para a sua empresa e testada em casos reais dela, e ela entra no seu organograma.</li>
-      <li><strong>A consulta de capacidade</strong>: quanto cada processo seu consome e quantos clientes cabem na sua semana.</li>
-      <li><strong>Instalação guiada</strong> e o guia Comece Aqui, em PDF.</li>
-    </ul>
-    <p class="small" style="margin-top:14px">Duas trilhas: quem começa do zero e quem já tem empresa e quer organizar o que existe.</p>
+</div></section>
+
+<!-- HIRE -->
+<style>
+.hire{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:2px solid var(--ink);margin-top:34px}
+.hire div{padding:20px;border-left:2px solid var(--ink)}.hire div:first-child{border-left:0}
+.hire b{font:850 30px/1 var(--f);font-stretch:118%;color:var(--red);display:block;margin-bottom:10px}
+.hire p{font-size:15px;margin:6px 0 0}
+@media(max-width:860px){.hire{grid-template-columns:1fr}.hire div{border-left:0;border-top:2px solid var(--ink)}.hire div:first-child{border-top:0}}
+</style>
+<section class="band"><div class="wrap">
+  <span class="kick">Sem teto de 25</span>
+  <h2>Faltou alguém? A sua empresa contrata.</h2>
+  <p class="lede">Os 25 cargos cobrem o que quase toda consultoria precisa. O seu nicho pode pedir mais: precificação, eventos, um canal que só o seu público usa. Você diz o que falta e o próprio produto conduz a contratação, de um agente ou de uma diretoria inteira.</p>
+  <div class="hire">
+    <div><b>01</b><h3>Falta mesmo?</h3><p>Antes de contratar, confere se um cargo atual resolve com um ajuste.</p></div>
+    <div><b>02</b><h3>Entrevista</h3><p>Pergunta o que o cargo vai entregar, com que frequência e o que não pode fazer.</p></div>
+    <div><b>03</b><h3>Escreve o cargo</h3><p>Cria a skill nova com os documentos da sua empresa dentro.</p></div>
+    <div><b>04</b><h3>Testa</h3><p>Roda em três casos reais seus. Só segue se passar.</p></div>
+    <div><b>05</b><h3>Você admite</h3><p>Com o seu ok, o cargo entra no organograma com o selo de contratado.</p></div>
   </div>
 </div></section>
 
+<!-- RECEIVE -->
 <style>
-.no{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
-.no h3{margin:0 0 10px;font-size:19px}
-@media(max-width:760px){.no{grid-template-columns:1fr}}
+.rc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px}
+.rc div{border:2px solid var(--ink);padding:22px}.rc .mono{color:var(--red);display:block;margin-bottom:10px}
+.rc p{font-size:15px;margin:8px 0 0}
+@media(max-width:860px){.rc{grid-template-columns:1fr}}
 </style>
-<section class="band"><div class="in no">
-  <div><h3>É para você se</h3><ul>
-    <li>é consultor ou mentor e quer uma empresa, não só uma agenda cheia;</li>
-    <li>topa dedicar cerca de 1 hora por etapa, no seu ritmo;</li>
-    <li>tem ou vai assinar o Claude Pro (cerca de US$ 20 por mês).</li></ul></div>
-  <div><h3>Não é para você se</h3><ul>
-    <li>procura curso gravado para assistir;</li>
-    <li>quer resultado sem fazer as etapas;</li>
-    <li>não quer assinar o Claude Pro: a versão gratuita não roda o produto.</li></ul></div>
+<section class="band"><div class="wrap">
+  <span class="kick">No pacote</span><h2>O que chega para você.</h2>
+  <div class="rc">
+    <div><span class="mono">01 · TIME</span><h3>Os 25 cargos</h3><p>Do CEO ao Cold E-mail, cada um com função, régua e jeito de trabalhar escritos. Nascem conforme você avança nas etapas.</p></div>
+    <div><span class="mono">02 · PAINEL</span><h3>O painel da sua empresa</h3><p>Com o seu nome no topo: a etapa em que você está, o que já foi entregue, os cargos vivos e os que vão nascer.</p></div>
+    <div><span class="mono">03 · DOCUMENTOS</span><h3>Os documentos da fundação</h3><p>Cliente ideal, concorrência, ofertas, marca, voz, comunicação e processo de vendas. Seus, para sempre.</p></div>
+    <div><span class="mono">04 · SKILLS</span><h3>As skills da sua empresa</h3><p>Geradas a cada etapa aprovada, com os seus dados dentro. É o que faz o texto sair com a sua cara.</p></div>
+    <div><span class="mono">05 · CAPACIDADE</span><h3>A consulta de capacidade</h3><p>Quanto cada processo seu consome e quantos clientes cabem na sua semana antes de você vender mais.</p></div>
+    <div><span class="mono">06 · INÍCIO</span><h3>Instalação guiada</h3><p>Passo a passo e o guia Comece Aqui em PDF. Duas trilhas: do zero ou organizando a empresa que você já tem.</p></div>
+  </div>
 </div></section>
 
+<!-- PATHS -->
 <style>
-.price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
-.big{font:800 clamp(56px,9vw,104px)/1 Archivo,sans-serif;font-stretch:112%;white-space:nowrap}
-@media(max-width:760px){.price{grid-template-columns:1fr}}
+.cmp{width:100%;border-collapse:collapse;margin-top:34px;font-size:15px}
+.cmp th,.cmp td{padding:14px 12px;border-bottom:1px solid var(--off);text-align:left;vertical-align:top}
+.cmp thead th{border-bottom:2px solid var(--ink);font-size:14px}
+.cmp th:last-child,.cmp td:last-child{background:var(--soft)}
+.cmp thead th:last-child{background:var(--ink);color:#fff}
+.cmp td:first-child{font-weight:700;width:22%}
+.cmpw{overflow-x:auto}
 </style>
-<section class="band" id="preco"><div class="in price">
+<section class="band"><div class="wrap">
+  <span class="kick">Comparação</span><h2>Três caminhos para não fazer tudo sozinho.</h2>
+  <div class="cmpw"><table class="cmp">
+    <thead><tr><th></th><th>IA solta no chat</th><th>Agência e freelancers</th><th>Matriz do Mentor</th></tr></thead>
+    <tbody>
+      <tr><td>Conhece o seu negócio</td><td>Só o que você colar a cada conversa</td><td>Depois de semanas de briefing</td><td>Lê os seus documentos aprovados antes de cada entrega</td></tr>
+      <tr><td>Áreas cobertas</td><td>A que você lembrar de pedir</td><td>Um contrato por área</td><td>Direção, planejamento, marketing, comercial e operação</td></tr>
+      <tr><td>As áreas conversam</td><td>Não</td><td>Raramente</td><td>Sim: o COO costura e o plano é a régua de todos</td></tr>
+      <tr><td>Quem decide</td><td>Você, sobre tudo</td><td>Muitas vezes eles</td><td>Você, num lote só, com recomendação</td></tr>
+      <tr><td>Custo</td><td>A assinatura, mais o seu tempo</td><td>Mensalidade por área</td><td>R$ 497 uma vez, mais o Claude Pro</td></tr>
+      <tr><td>Fica com você</td><td>Conversas soltas</td><td>Até o contrato acabar</td><td>Os documentos, as skills e o organograma</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<!-- FIT -->
+<style>.fit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:30px}.fit ul{margin:0;padding-left:20px}.fit li{margin-bottom:9px}.fit h3{margin-bottom:12px}@media(max-width:760px){.fit{grid-template-columns:1fr}}</style>
+<section class="band"><div class="wrap">
+  <h2>É para você? Seja honesto.</h2>
+  <div class="fit">
+    <div><h3>É para você se</h3><ul><li>é consultor ou mentor e quer uma empresa, não só uma agenda cheia;</li><li>topa dedicar cerca de 1 hora por etapa, no seu ritmo;</li><li>prefere decidir a fazer, e quer aprovar em vez de escrever;</li><li>tem ou vai assinar o Claude Pro (cerca de US$ 20 por mês).</li></ul></div>
+    <div><h3>Não é para você se</h3><ul><li>procura curso gravado para assistir;</li><li>quer resultado sem fazer as etapas;</li><li>quer que a IA publique e envie sozinha, sem o seu ok;</li><li>não quer assinar o Claude Pro: a versão gratuita não roda o produto.</li></ul></div>
+  </div>
+</div></section>
+
+<!-- PRICE -->
+<style>
+#preco{background:var(--dk);color:#fff;border-top-color:var(--red)}
+.price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.big{font:850 clamp(72px,12vw,148px)/.9 var(--f);font-stretch:118%}
+.pl{list-style:none;margin:20px 0 26px;padding:0}.pl li{padding:9px 0;border-bottom:1px solid #333}.pl li::before{content:"✓ ";color:var(--red);font-weight:800}
+.guar{border:2px solid var(--red);padding:16px 18px;margin-top:18px}
+@media(max-width:860px){.price{grid-template-columns:1fr}}
+</style>
+<section class="band" id="preco"><div class="wrap price">
   <div>
+    <span class="kick">Investimento</span>
     <p class="small" style="margin:0">Pagamento único</p>
     <div class="big">R$ 497</div>
-    <p style="margin-top:8px">ou em até 12x no cartão</p>
+    <p style="margin-top:12px;font-size:19px">ou em até 12x no cartão</p>
+    <p class="small">Uma vez, sem mensalidade nossa. A diretoria, os documentos e as skills ficam com você.</p>
   </div>
   <div>
-    <p>Posicionamento, conteúdo e prospecção costumam ser três contratos que não conversam entre si. Aqui é uma diretoria só, montada com os seus dados, e ela fica com você.</p>
-    <p><strong>Garantia de 7 dias.</strong> Se não for para você, devolvemos o valor integral, sem perguntas.</p>
-    <a class="btn" href="#preco" data-checkout>Comprar a Matriz do Mentor</a>
+    <ul class="pl"><li>25 cargos que nascem nas 10 etapas</li><li>Painel da empresa com o seu nome</li><li>Documentos e skills da sua empresa</li><li>Consulta de capacidade</li><li>Contratação de cargos novos quando faltar alguém</li><li>Instalação guiada e guia Comece Aqui</li></ul>
+    <a class="btn" href="#preco" data-checkout style="width:100%">Comprar a Matriz do Mentor</a>
+    <div class="guar"><b>Garantia de 7 dias.</b> Instale, faça as primeiras etapas. Se não for para você, devolvemos o valor integral, sem perguntas.</div>
   </div>
 </div></section>
 
+<!-- FAQ -->
 <style>
-details{border-top:2px solid var(--line);padding:14px 0}details:last-child{border-bottom:2px solid var(--line)}
-summary{cursor:pointer;font-weight:600;min-height:28px}summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-details p{margin:10px 0 0}
+.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px)}
+details{border-top:2px solid var(--ink);padding:16px 0}details:last-child{border-bottom:2px solid var(--ink)}
+summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px}summary::after{content:"+";color:var(--red);font-weight:850}details[open] summary::after{content:"−"}
+summary::-webkit-details-marker{display:none}details p{margin:10px 0 0;color:var(--mut)}
+@media(max-width:860px){.faq{grid-template-columns:1fr}}
 </style>
-<section class="band"><div class="in">
-  <h2 style="margin-bottom:24px">Perguntas frequentes</h2>
-  <div id="faq"></div>
+<section class="band" id="faq"><div class="wrap faq">
+  <div><span class="kick">Dúvidas</span><h2>Perguntas frequentes.</h2></div>
+  <div id="fq"></div>
 </div></section>
 
-<style>.end{text-align:left}.foot{padding:24px max(5vw,16px);font-size:14px;color:var(--mut)}</style>
-<section class="band end"><div class="in">
-  <h2>Sua empresa começa pelo cliente ideal. A etapa 1 leva cerca de uma hora.</h2>
-  <p style="margin:16px 0 24px">R$ 497 ou 12x · 7 dias de garantia · requer Claude Pro</p>
-  <a class="btn" href="#preco" data-checkout>Quero montar a minha empresa</a>
+<!-- END -->
+<section class="band dark"><div class="wrap">
+  <h2 style="max-width:18ch">Sua diretoria começa pelo cliente ideal. A etapa 1 leva cerca de uma hora.</h2>
+  <p class="lede">R$ 497 ou 12x · 7 dias de garantia · requer Claude Pro</p>
+  <a class="btn" href="#preco" data-checkout style="margin-top:12px">Quero montar a minha empresa</a>
 </div></section>
-<footer class="foot">Matriz do Mentor · Fábio Porto Ribeiro · Habitus Finance Consultoria Ltda · Paulínia/SP</footer>
+<footer class="wrap" style="padding:26px max(5vw,18px);font-size:14px;color:var(--mut)">Matriz do Mentor · Fábio Porto Ribeiro · Habitus Finance Consultoria Ltda · Paulínia/SP · Claude é marca da Anthropic; a Matriz do Mentor é um produto independente.</footer>
 
 <script>{
-const steps=[["Ponto de partida","do zero ou empresa existente"],["Cliente ideal","quem compra e por quê"],["Concorrência","onde você ganha"],["Produto e preço","a oferta que vende"],["Marca","o lugar que você ocupa"],["Tom de voz","como você fala"],["Comunicação","a mensagem central"],["Processo de vendas","do primeiro contato ao sim"],["Processos","horas por cliente e o seu teto"],["Plano","metas, gargalo e próximos 90 dias"]];
-document.getElementById('steps').innerHTML=steps.map((s,i)=>`<li><b>${String(i+1).padStart(2,'0')}</b><div><strong>${s[0]}</strong><span>${s[1]}</span></div></li>`).join('');
-const faq=[["Preciso saber programar?","Não. Você conversa com os cargos em português, no Claude. A instalação é guiada passo a passo."],["Funciona no Claude gratuito?","Não. O produto usa skills e execução de código, que exigem o Claude Pro (cerca de US$ 20 por mês, cobrado pela Anthropic, à parte)."],["Quanto tempo leva?","Cerca de 1 hora por etapa, no seu ritmo. Cada etapa só libera a seguinte quando você aprova o documento dela."],["Serve para quem já tem empresa?","Sim. Há uma trilha própria, que começa por um diagnóstico do que já existe em vez de criar do zero."],["O que é a caixa Operações no painel?","Uma plataforma de gestão opcional, para quem quer tirar os processos da planilha. Tem teste de 30 dias sem cartão e não faz parte deste pacote."],["Fico limitado aos 25 cargos?","Não. Se você quiser mais um agente ou uma diretoria inteira (precificação, eventos, um canal específico do seu nicho), o próprio produto conduz a criação: entende o que falta, escreve o cargo, testa em casos reais da sua empresa e só ativa com a sua aprovação. O cargo novo aparece no organograma junto com os outros."],["Como funciona a garantia?","Você tem 7 dias a partir da compra para pedir o reembolso integral, sem precisar justificar."]];
-document.getElementById('faq').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
-const svg=document.getElementById('org');
-const W=560,cx=W/2,bw=118,bh=34;
-const areas=[["Planejamento",["Cliente ideal","Produto","Marca","Concorrência"]],["Operação",["Processos","Entrega","Parcerias","Financeiro"]],["Marketing",["Tom de voz","Copy","Social","Vídeos"]],["Comercial",["Vendas","SDR Insta","SDR LinkedIn","E-mail frio"]]];
-let h='',boxes=[];
-const box=(x,y,w,t,k)=>{boxes.push(k);return `<rect class="box" data-k="${k}" x="${x}" y="${y}" width="${w}" height="${bh}" rx="2"/><text class="lbl" data-k="${k}" x="${x+w/2}" y="${y+bh/2+4}" text-anchor="middle">${t}</text>`};
-h+=`<rect x="${cx-150}" y="6" width="300" height="44" fill="#111" rx="2"/><text class="nm" x="${cx}" y="34" text-anchor="middle">Carla Mendes Consultoria</text>`;
-const dx=[70,210,350,490];
-h+=`<path class="wire" d="M${cx} 50V66M${dx[0]} 66H${dx[3]}${dx.map(x=>`M${x} 66V80`).join('')}"/>`;
-["CEO","COO","CMO","Diretor Comercial"].forEach((n,i)=>{h+=box(dx[i]-59,80,118,n,"0")});
-const ax=[70,210,350,490];
-h+=`<path class="wire" d="${ax.map(x=>`M${x} 114V146`).join('')}"/>`;
-areas.forEach((a,i)=>{const x=ax[i]-bw/2;h+=box(x,146,bw,a[0],String(i+1));a[1].forEach((r,j)=>{const y=206+j*68;h+=`<path class="wire" d="M${ax[i]} ${j?y-34:180}V${y}"/>`+box(x+8,y,bw-16,r,`${i+1}.${j}`)})});
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const CARGOS=[{"id": "ceo", "n": "CEO", "a": "Direção", "f": "Protege e faz crescer a empresa: foco, caixa, evidência e decisão.", "e": ["Sessão do conselho", "Stress test de plano", "Pauta de prioridades"], "cmd": "/ceo", "et": 1, "pai": "Fundador"}, {"id": "coo", "n": "COO", "a": "Direção", "f": "Faz o plano estratégico virar realidade em todas as áreas.", "e": ["Reunião de operação", "Ordens de serviço", "Mediação entre áreas"], "cmd": "/coo", "et": 1, "pai": "CEO"}, {"id": "planejamento", "n": "Planejamento Estratégico", "a": "Planejamento", "f": "Um plano que cabe na empresa: meta × restrições, gargalo e cenários.", "e": ["PLANO.md", "Planilha do plano", "Revisão mensal"], "cmd": "/planejamento", "et": 10, "pai": "COO"}, {"id": "icp", "n": "ICP", "a": "Planejamento", "f": "Para quem a empresa trabalha e para quem não trabalha.", "e": ["ICP.md", "Critérios de fit e sinais de compra", "Anti-ICP"], "cmd": "/icp", "et": 2, "pai": "Planejamento Estratégico"}, {"id": "produto", "n": "Produto", "a": "Planejamento", "f": "As ofertas, a escada entre elas e o preço.", "e": ["OFERTAS.md", "Precificação por valor", "Validação antes de construir"], "cmd": "/produto", "et": 4, "pai": "Planejamento Estratégico"}, {"id": "branding", "n": "Branding", "a": "Planejamento", "f": "O lugar que a marca ocupa na cabeça do cliente.", "e": ["MARCA.md", "Posicionamento e tese", "Identidade visual"], "cmd": "/branding", "et": 5, "pai": "Planejamento Estratégico"}, {"id": "inteligencia", "n": "Inteligência Competitiva", "a": "Planejamento", "f": "Contra quem o cliente compara você, e o que isso muda.", "e": ["CONCORRENCIA.md", "Battlecard", "Monitoramento mensal"], "cmd": "/concorrencia", "et": 3, "pai": "Planejamento Estratégico"}, {"id": "financeiro", "n": "Financeiro", "a": "Operação", "f": "O caixa aguenta, toda venda vira dinheiro e todo gasto passa pelo gate.", "e": ["Boletim semanal", "Gate de gasto", "Régua de cobrança"], "cmd": "/financeiro", "et": 10, "pai": "COO"}, {"id": "cmo", "n": "CMO", "a": "Direção", "f": "Demanda de entrada e mensagem, marca intacta e custo por cliente caindo.", "e": ["Placar de marketing", "Plano de canais e verba", "Aprovação de campanha"], "cmd": "/cmo", "et": 6, "pai": "COO"}, {"id": "tom-de-voz", "n": "Tom de Voz", "a": "Marketing", "f": "Como a marca fala, em qualquer canal.", "e": ["VOZ.md", "Revisão de textos", "Antes e depois"], "cmd": "/voz", "et": 6, "pai": "CMO"}, {"id": "comunicacao", "n": "Comunicação", "a": "Marketing", "f": "O que a marca diz, para quem e em que ordem.", "e": ["COMUNICACAO.md", "Mapa de mensagens", "Objeções e respostas"], "cmd": "/comunicacao", "et": 7, "pai": "CMO"}, {"id": "agencia", "n": "Agência de Performance", "a": "Marketing", "f": "Mídia paga e funil medidos até a venda.", "e": ["Funil reverso", "Plano de mídia", "Diagnóstico de funil"], "cmd": "/agencia", "et": 7, "pai": "CMO"}, {"id": "copy", "n": "Copy", "a": "Marketing", "f": "A mensagem certa para o público certo, antes da campanha subir.", "e": ["Briefing de campanha", "Ganchos e peças", "Plano de teste"], "cmd": "/copy", "et": 7, "pai": "CMO"}, {"id": "social", "n": "Social Media", "a": "Marketing", "f": "Autoridade no Instagram que reduz o atrito da decisão.", "e": ["Auditoria do perfil", "Plano editorial", "Relatório de autoridade"], "cmd": "/social", "et": 6, "pai": "CMO"}, {"id": "videos", "n": "Vídeos", "a": "Marketing", "f": "Criativos em vídeo prontos para anunciar ou postar.", "e": ["Roteiros", "Vídeos 9:16", "Lote por campanha"], "cmd": "/videos", "et": 1, "pai": "CMO"}, {"id": "diretor-comercial", "n": "Diretor Comercial", "a": "Direção", "f": "Prospecção ativa e conversão: nenhum lead esfria do nosso lado.", "e": ["Lote único de prospecção", "Fila do dia e follow-up", "Proposta"], "cmd": "/comercial", "et": 8, "pai": "COO"}, {"id": "processo-vendas", "n": "Processo de Vendas", "a": "Comercial", "f": "O caminho escrito do lead ao cliente.", "e": ["PROCESSO-VENDAS.md", "Roteiros e qualificação", "Contrato marketing–vendas"], "cmd": "/processo-vendas", "et": 8, "pai": "Diretor Comercial"}, {"id": "sdr-instagram", "n": "SDR Instagram", "a": "Comercial", "f": "Conversas qualificadas com quem tem o problema que você resolve.", "e": ["Lote para aprovação", "Condução das respostas", "Passagem ao comercial"], "cmd": "/sdr-instagram", "et": 6, "pai": "Diretor Comercial"}, {"id": "sdr-linkedin", "n": "SDR LinkedIn", "a": "Comercial", "f": "Conversas com decisores no seu LinkedIn pessoal.", "e": ["Lote para aprovação", "Cadência SPIN", "Passagem ao comercial"], "cmd": "/sdr-linkedin", "et": 8, "pai": "Diretor Comercial"}, {"id": "cold-email", "n": "Cold E-mail", "a": "Comercial", "f": "Sequências de e-mail frio prontas para disparo.", "e": ["Sequência com A/B", "Planilha de importação", "Campanha em rascunho na ferramenta de envio"], "cmd": "/cold-email", "et": 8, "pai": "Diretor Comercial"}, {"id": "escudeiro", "n": "Escudeiro Comercial", "a": "Comercial", "f": "A verdade do funil: registro, prazos, previsão e passagem à entrega.", "e": ["Ronda do funil", "Placar por origem", "Previsão do mês"], "cmd": "/escudeiro", "et": 8, "pai": "Diretor Comercial"}, {"id": "processos", "n": "Processos", "a": "Operação", "f": "Como cada produto é entregue, quanto tempo custa e onde está o gargalo.", "e": ["Mapa de processos", "Capacidade em clientes", "Gargalo real"], "cmd": "/processos", "et": 9, "pai": "COO"}, {"id": "entrega", "n": "Entrega", "a": "Operação", "f": "O vendido entregue com resultado e o mínimo de horas do fundador.", "e": ["Onboarding", "Ronda de entrega", "Capacidade × teto"], "cmd": "/entrega", "et": 8, "pai": "COO"}, {"id": "parcerias", "n": "Parcerias", "a": "Operação", "f": "Canais de terceiros que trazem clientes todo mês.", "e": ["Carteira de parceiros", "Kit do parceiro", "Pilotos"], "cmd": "/parcerias", "et": 10, "pai": "COO"}, {"id": "infoprodutos", "n": "Infoprodutos", "a": "Operação", "f": "Receita que não depende da hora do fundador.", "e": ["Tese do produto", "Página simulada", "Economia da unidade"], "cmd": "/infoprodutos", "et": 10, "pai": "COO"}];
+const ETAPAS=[["Ponto de partida","CEREBRO.md","Quem é você, o que vende, provas reais, regras e o que nunca dizer. A memória que todos os cargos leem."],["Cliente ideal","ICP.md","Para quem você trabalha e para quem não trabalha, com os sinais de compra."],["Concorrência","CONCORRENCIA.md","Contra quem o cliente compara você e onde você ganha."],["Produto e preço","OFERTAS.md","A escada de ofertas e o preço pelo valor, não pela hora."],["Marca","MARCA.md","O lugar que você ocupa na cabeça do cliente."],["Tom de voz","VOZ.md","Como você fala, com antes e depois. Daqui em diante, nada sai com cara de IA."],["Comunicação","COMUNICACAO.md","A mensagem central, por público e em que ordem."],["Processo de vendas","PROCESSO-VENDAS.md","O caminho escrito do primeiro contato ao sim."],["Processos","Mapa de processos","Quantas horas cada cliente consome e o seu teto real."],["Plano","PLANO.md","Metas, gargalo, verba e os próximos 90 dias."]];
+/* ---------- HERO ORG ---------- */
+const svg=$('#org');
+const COLS=[["Direção",["CEO","COO","CMO","Dir. Comercial"]],["Planejamento",["Planejamento","ICP","Produto","Branding","Concorrência"]],["Marketing",["Tom de Voz","Comunicação","Agência","Copy","Social","Vídeos"]],["Comercial",["Processo Vendas","SDR Instagram","SDR LinkedIn","Cold E-mail","Escudeiro"]],["Operação",["Financeiro","Processos","Entrega","Parcerias","Infoprodutos"]]];
+const ID={"CEO":"ceo","COO":"coo","CMO":"cmo","Dir. Comercial":"diretor-comercial","Planejamento":"planejamento","ICP":"icp","Produto":"produto","Branding":"branding","Concorrência":"inteligencia","Tom de Voz":"tom-de-voz","Comunicação":"comunicacao","Agência":"agencia","Copy":"copy","Social":"social","Vídeos":"videos","Processo Vendas":"processo-vendas","SDR Instagram":"sdr-instagram","SDR LinkedIn":"sdr-linkedin","Cold E-mail":"cold-email","Escudeiro":"escudeiro","Financeiro":"financeiro","Processos":"processos","Entrega":"entrega","Parcerias":"parcerias","Infoprodutos":"infoprodutos"};
+const W=600,cw=106,gap=(W-5*cw)/6,bh=30;
+let h=`<rect x="150" y="8" width="300" height="58" fill="#e4002b" rx="2"/><text class="o-top" id="oname" x="300" y="38" text-anchor="middle">Sua Empresa</text><text class="o-sub" style="fill:#ffd0d8" x="300" y="55" text-anchor="middle">FUNDADOR · ÚLTIMA PALAVRA</text>`;
+const xs=COLS.map((_,i)=>gap+i*(cw+gap));
+h+=`<path class="o-w" d="M300 66V84M${xs[0]+cw/2} 84H${xs[4]+cw/2}${xs.map(x=>`M${x+cw/2} 84V98`).join('')}"/>`;
+COLS.forEach((c,i)=>{const x=xs[i];h+=`<rect x="${x}" y="98" width="${cw}" height="${bh}" fill="#f3f3f3" rx="2"/><text x="${x+cw/2}" y="117" text-anchor="middle" style="font:700 11px Archivo,sans-serif;fill:#0d0d0d">${c[0]}</text>`;
+ c[1].forEach((r,j)=>{const y=146+j*62;h+=`<path class="o-w" d="M${x+cw/2} ${j?y-32:128}V${y}"/><rect class="o-box" data-id="${ID[r]}" x="${x+4}" y="${y}" width="${cw-8}" height="${bh}" rx="2"/><text class="o-lb" data-id="${ID[r]}" x="${x+cw/2}" y="${y+19}" text-anchor="middle">${r}</text>`})});
 svg.innerHTML=h;
-const order=["0","1","1.0","1.1","1.2","1.3","2","2.0","2.1","2.2","2.3","3","3.0","3.1","3.2","3.3","4","4.0","4.1","4.2","4.3"];
-const els=k=>svg.querySelectorAll(`[data-k="${k}"]`);
-let n=0;const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const tick=()=>{order.forEach((k,i)=>els(k).forEach(e=>{e.classList.toggle('on',i<n);e.classList.toggle('lit',i===n-1)}));n=n>=order.length?0:n+1};
-if(still){n=order.length;tick()}else{tick();setInterval(tick,700)}
-const CHECKOUT='https://pay.kiwify.com.br/JNCrcMi';if(CHECKOUT)document.querySelectorAll('[data-checkout]').forEach(a=>{a.href=CHECKOUT;a.addEventListener('click',()=>{try{fbq('track','InitiateCheckout')}catch(e){}})});
+const etOf=Object.fromEntries(CARGOS.map(c=>[c.id,c.et]));
+let step=0;
+const paint=s=>{let on=0;$$('#org [data-id]').forEach(e=>{const et=etOf[e.dataset.id];e.classList.toggle('on',et<=s);e.classList.toggle('lit',et===s)});CARGOS.forEach(c=>{if(c.et<=s)on++});$('#cE').textContent=Math.max(1,Math.min(s,10));$('#cC').textContent=on};
+const heroLoop=()=>{step=step>=11?0:step+1;paint(Math.min(step,10));if(step===4)$('#t1').classList.add('show');if(step===7)$('#t2').classList.add('show');if(step===0){$('#t1').classList.remove('show');$('#t2').classList.remove('show')}};
+if(still){paint(10);$('#t1').classList.add('show');$('#t2').classList.add('show')}else{paint(0);setInterval(heroLoop,1100)}
+const nm=$('#nm');let stored='';try{stored=localStorage.getItem('mm_nome')||''}catch(e){}
+const setName=v=>{const t=(v||'').trim()||'Sua Empresa';$('#oname').textContent=t;$('#coName').textContent=v.trim()?t:CUR.co;try{localStorage.setItem('mm_nome',v)}catch(e){}};
+nm.addEventListener('input',()=>{setName(nm.value);if(!still){step=0}});
+/* ---------- TABS ---------- */
+const BA={"Vendas":["Toda segunda você abre a planilha, procura quem não respondeu e pede à IA uma mensagem para cada um. Metade fica para depois.","O Diretor Comercial traz a fila do dia com o próximo passo de cada lead, o Escudeiro avisa quem está esfriando e o follow-up chega escrito na sua voz. Você aprova e envia."],"Conteúdo":["Você escreve o post na hora que dá, pede ajuda à IA, recebe um texto que podia ser de qualquer um e reescreve.","O Social Media monta a pauta da semana a partir do seu cliente ideal e do seu tom de voz. Você recebe o carrossel pronto e aprova."],"Prospecção":["Você entra no Instagram e no LinkedIn sem lista, manda mensagem para quem lembrar e não sabe quem respondeu.","Os SDRs escolhem quem tem o sinal do seu cliente ideal, preparam a abordagem com intenção clara e entregam um lote para aprovação. O funil fica registrado."],"Caixa":["Você olha o saldo quando aperta e decide gasto novo no impulso.","O Financeiro mostra as próximas 4 semanas, acompanha cada venda até o dinheiro entrar e pergunta antes de qualquer gasto: precisa ser agora?"],"Entrega":["Cada cliente é entregue de um jeito, e você não sabe quantas horas ele consome.","O cargo de Processos escreve como cada produto é entregue e mostra quantos clientes cabem na sua semana. A Entrega organiza o resto."]};
+const tabs=$('#tabs'),ba=$('#ba');
+tabs.innerHTML=Object.keys(BA).map(k=>`<button role="tab">${k}</button>`).join('');
+const showBA=k=>{$$('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.textContent===k));ba.innerHTML=`<div><h3>Usando a IA como assistente</h3><p>${BA[k][0]}</p></div><div class="aft"><h3>Com a sua diretoria</h3><p>${BA[k][1]}</p></div>`};
+$$('#tabs button').forEach(b=>b.onclick=()=>showBA(b.textContent));showBA('Vendas');
+/* ---------- SIMULATOR ---------- */
+const NICHES={
+"Consultor financeiro":{co:"Carla Mendes Consultoria",d:"consultoria financeira para PMEs",cli:"donos de empresa de serviço",tema:"3 sinais de que o lucro não vira caixa",oferta:"diagnóstico de caixa",ticket:"R$ 2.400"},
+"Consultor de gestão":{co:"Rocha Gestão",d:"processos e indicadores",cli:"indústrias de até 100 pessoas",tema:"Por que a reunião de resultado não muda nada",oferta:"mapeamento de processos",ticket:"R$ 8.500"},
+"Mentor de negócios":{co:"Mentoria Paulo Viana",d:"mentoria para empresários",cli:"empresários que faturam até R$ 300 mil/mês",tema:"O dono que é o gargalo da própria empresa",oferta:"mentoria de 6 meses",ticket:"R$ 12.000"},
+"Consultor de marketing":{co:"Lira Marketing Consultivo",d:"posicionamento e funil",cli:"clínicas e escritórios",tema:"Seu Instagram não vende porque fala com todo mundo",oferta:"plano de posicionamento",ticket:"R$ 4.800"},
+"Consultor de RH":{co:"Nogueira Pessoas",d:"cargos, salários e liderança",cli:"empresas em crescimento",tema:"Contratação errada custa mais que um salário",oferta:"plano de cargos e salários",ticket:"R$ 9.000"},
+"Mentor de carreira":{co:"Ana Prado Carreiras",d:"transição e recolocação",cli:"gestores em transição",tema:"Currículo não é o problema da sua recolocação",oferta:"programa de transição",ticket:"R$ 3.200"},
+"Consultor jurídico":{co:"Bastos Jurídico Empresarial",d:"consultivo para empresas",cli:"sócios de empresas familiares",tema:"O contrato social que ninguém leu até a briga",oferta:"revisão societária",ticket:"R$ 6.000"},
+"Consultor contábil":{co:"Teixeira Contábil Consultivo",d:"planejamento tributário",cli:"empresas do Simples perto do teto",tema:"Quando sair do Simples vale a pena",oferta:"planejamento tributário",ticket:"R$ 5.500"}};
+let CUR=NICHES["Consultor financeiro"],VIEW='hoje',STATE={};
+const FEED=n=>({
+hoje:[
+{k:"coo",c:"COO",t:"07:50",ini:"CO",tx:"Bom dia. O seu dia em três pontos:",lst:[["Reunião de proposta com um lead às 11h","agenda"],[`2 pessoas pediram o ${n.oferta}`,"Instagram"],["Uma cobrança vence amanhã","caixa"]],acts:[]},
+{k:"sdr-instagram",c:"SDR Instagram",t:"Manhã",ini:"SI",tx:`Chegaram 9 comentários e mensagens. Separei 4 com perfil de ${n.cli} e preparei a abordagem de cada um.`,kp:[["9","chegaram"],["4","com o perfil"],["0","enviadas sem você"]],dr:`Oi, Marina! Vi seu comentário no post sobre "${n.tema}". Sou da ${n.co} e trabalho com ${n.cli}. Isso que você contou acontece aí hoje, ou foi algo pontual?`,ok:"Aprovar lote"},
+{k:"financeiro",c:"Financeiro",t:"09h",ini:"FI",tx:"As próximas 4 semanas de caixa, antes de você decidir qualquer gasto.",kp:[["R$ 14.200","entra"],["R$ 9.850","sai"],["R$ 2.400","em atraso",1]],dr:`Um cliente está 6 dias atrasado (${n.ticket}). Preparei uma cobrança educada para você aprovar. Recomendo esperar a ferramenta nova de R$ 89/mês até o dia 20: o caixa aguenta, mas fica apertado na semana 3.`,ok:"Concordo"},
+{k:"social",c:"Social Media",t:"Meio-dia",ini:"SM",tx:"O carrossel de quarta está pronto, no seu tom de voz.",dr:`Carrossel · 6 telas\n1. ${n.tema}\n2. O que o cliente sente antes de perceber\n3. O que está por trás (o seu método, em uma frase)\n4. Um exemplo do dia a dia de ${n.cli}\n5. O que fazer esta semana\n6. Comenta DIRETORIA para receber o checklist`,ok:"Aprovar post"},
+{k:"diretor-comercial",c:"Diretor Comercial",t:"Início da tarde",ini:"DC",tx:"Três propostas paradas. Preparei o retorno de cada uma.",lst:[[`Proposta de ${n.oferta}, enviada`,"5 dias"],["Lead que pediu reunião","2 dias"],["Indicação de cliente","hoje"]],dr:`"Oi, Rafael! Conseguiu olhar a proposta do ${n.oferta}? Se ajudar, separo 20 minutos na quinta às 15h para tirar as dúvidas."`,ok:"Aprovar envios"},
+{k:"agencia",c:"Agência de Performance",t:"Tarde",ini:"AP",tx:"O anúncio B está custando o dobro por lead do anúncio A, sem vender. Recomendo pausar o B e testar um gancho novo.",kp:[["R$ 11","lead no A"],["R$ 24","lead no B",1]],ok:"Aprovar sugestão"},
+{k:"escudeiro",c:"Escudeiro Comercial",t:"Fim do dia",ini:"EC",tx:"Ronda do funil: 3 leads estão sem próximo passo marcado. Já deixei a tarefa para o comercial, com data.",kp:[["17","no funil"],["3","sem próximo passo",1],["2","propostas abertas"]],ok:"Ciente"}],
+semana:[
+{k:"cmo",c:"CMO",t:"Segunda",ini:"CM",tx:"Placar da semana passada: o conteúdo que mais trouxe conversa foi o de dor. Proponho repetir o formato.",kp:[["31","conversas"],["6","qualificadas"],["2","propostas"]],ok:"Aprovar plano"},
+{k:"planejamento",c:"Planejamento Estratégico",t:"Terça",ini:"PE",tx:"Você está 2 vendas abaixo da meta do mês. O gargalo é proposta enviada, não lead.",dr:"Recomendo mover 2 horas da semana de conteúdo para follow-up de propostas até o dia 30.",ok:"Concordo"},
+{k:"copy",c:"Copy",t:"Quarta",ini:"CP",tx:"3 ganchos novos para testar contra o anúncio atual, com as provas reais do seu CEREBRO.",ok:"Aprovar teste"},
+{k:"entrega",c:"Entrega",t:"Sexta",ini:"EN",tx:"Ronda de entrega: um cliente está 1 semana atrasado na etapa dele. Preparei a mensagem de reagendamento.",ok:"Aprovar envio"}],
+mes:[
+{k:"ceo",c:"CEO",t:"Dia 1",ini:"CE",tx:`Sessão do conselho: o ${n.oferta} vende mais e consome menos horas. Recomendo pausar a oferta que menos converte por 60 dias.`,ok:"Concordo"},
+{k:"processos",c:"Processos",t:"Dia 5",ini:"PR",tx:"Com as horas de hoje, cabem 6 clientes ativos. Você está com 5.",kp:[["6","teto"],["5","ativos"],["1","vaga",1]],ok:"Ciente"},
+{k:"financeiro",c:"Financeiro",t:"Dia 10",ini:"FI",tx:"Fechamento: margem de 61% no mês. Uma despesa recorrente sem uso desde agosto.",ok:"Aprovar corte"}]});
+const nich=$('#niche');nich.innerHTML=Object.keys(NICHES).map(k=>`<button aria-pressed="${k==='Consultor financeiro'}">${k}</button>`).join('');
+$$('#niche button').forEach(b=>b.onclick=()=>{$$('#niche button').forEach(x=>x.setAttribute('aria-pressed',x===b));CUR=NICHES[b.textContent];STATE={};render()});
+$$('.bar button').forEach(b=>b.onclick=()=>{$$('.bar button').forEach(x=>x.setAttribute('aria-selected',x===b));VIEW=b.dataset.v;render()});
+const QS={"O que está esperando por mim?":()=>{const w=FEED(CUR)[VIEW].filter((x,i)=>x.ok&&!STATE[VIEW+i]).map(x=>x.c);return w.length?`Esperando você: ${w.join(', ')}.`:"Nada. Você liberou tudo o que dependia de você."},"Qual lead está esfriando?":()=>"A proposta enviada há 5 dias. O follow-up já está escrito no item do Diretor Comercial.","Posso gastar R$ 300 em anúncio?":()=>"Financeiro: o caixa aguenta. Agência: só se for no anúncio A, que tem o menor custo por lead. Decisão sua."};
+$('#qs').innerHTML=Object.keys(QS).map(q=>`<button>${q}</button>`).join('');
+$$('#qs button').forEach(b=>b.onclick=()=>{$('#ans div').textContent=QS[b.textContent]();$('#ans').classList.add('open')});
+function render(){
+ const v=($('#nm').value||'').trim();$('#coName').textContent=v||CUR.co;$('#coDesc').textContent=CUR.d;
+ const F=FEED(CUR)[VIEW];
+ const wait=F.filter((x,i)=>x.ok&&!STATE[VIEW+i]).length;
+ $('#left').textContent=wait?`${wait} esperando você`:'tudo liberado';
+ const seen=new Set();$('#team').innerHTML=F.filter(x=>!seen.has(x.c)&&seen.add(x.c)).map(x=>{const i=F.indexOf(x);const st=!x.ok?'del':STATE[VIEW+i]?'ok':'wait';return `<li class="${st}" data-go="${i}"><i></i><div>${x.c}<small>${st==='wait'?'espera você':st==='ok'?'aprovado':'entregou'}</small></div></li>`}).join('');
+ $$('#team li').forEach(li=>li.onclick=()=>document.getElementById('it'+li.dataset.go).scrollIntoView({behavior:still?'auto':'smooth',block:'nearest'}));
+ $('#feed').innerHTML=F.map((x,i)=>`<div class="item" id="it${i}"><span class="dot">${x.ini}</span><div><h4>${x.c}<span>${x.t}</span></h4><p>${esc(x.tx)}</p>${x.kp?`<div class="kpis">${x.kp.map(k=>`<div class="${k[2]?'warn':''}"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('')}</div>`:''}${x.lst?`<ul class="lst">${x.lst.map(l=>`<li><span>${esc(l[0])}</span><em>${l[1]}</em></li>`).join('')}</ul>`:''}<div class="acts">${x.ok?`<button class="a-ok ${STATE[VIEW+i]?'done':''}" data-i="${i}">${STATE[VIEW+i]?'Aprovado ✓':x.ok}</button><button class="a-adj" data-i="${i}">Pedir ajuste</button>`:''}${x.dr?`<button class="a-open" data-i="${i}">Abrir a entrega</button>`:''}</div>${x.dr?`<div class="draft" id="dr${i}">${esc(x.dr)}</div>`:''}<div class="adjnote" id="aj${i}">Você escreve o que mudar em uma frase. O cargo refaz e volta para o lote.</div></div></div>`).join('');
+ $$('#feed .a-ok').forEach(b=>b.onclick=()=>{if(STATE[VIEW+b.dataset.i])return;STATE[VIEW+b.dataset.i]=1;render()});
+ $$('#feed .a-adj').forEach(b=>b.onclick=()=>$('#aj'+b.dataset.i).classList.toggle('open'));
+ $$('#feed .a-open').forEach(b=>b.onclick=()=>{const d=$('#dr'+b.dataset.i);d.classList.toggle('open');b.textContent=d.classList.contains('open')?'Fechar a entrega':'Abrir a entrega'});
+ const tot=F.filter(x=>x.ok).length;const ed=$('#endday');
+ if(!wait){ed.innerHTML=`Fim ${VIEW==='hoje'?'do dia':VIEW==='semana'?'da semana':'do mês'}. Você tomou <b>${tot} decisões</b> e não escreveu uma linha. O time segue trabalhando.`;ed.classList.add('open')}else ed.classList.remove('open');
+}
+render();
+if(stored){nm.value=stored;setName(stored)}
+/* ---------- STEPS ---------- */
+const sl=$('#sl');sl.innerHTML=ETAPAS.map((e,i)=>`<li><button data-i="${i}"><b>${String(i+1).padStart(2,'0')}</b><span>${e[0]}</span><em>${e[1]}</em></button></li>`).join('');
+const showStep=i=>{$$('#sl button').forEach(b=>b.setAttribute('aria-current',+b.dataset.i===i));const e=ETAPAS[i];const born=CARGOS.filter(c=>c.et===i+1).map(c=>`<span>${c.n}</span>`).join('');const tot=CARGOS.filter(c=>c.et<=i+1).length;
+ $('#sd').innerHTML=`<span class="doc">${e[1]}</span><h3>${String(i+1).padStart(2,'0')} · ${e[0]}</h3><p>${e[2]}</p><div class="born"><p class="small" style="margin-bottom:8px">Cargos que nascem aqui</p>${born}</div><p class="small" style="margin-top:12px">${tot} de 25 cargos trabalhando depois desta etapa</p><div class="prog"><i style="width:${tot/25*100}%"></i></div>`};
+$$('#sl button').forEach(b=>b.onclick=()=>showStep(+b.dataset.i));showStep(0);
+/* ---------- CARGOS ---------- */
+const AREAS=["Todos","Direção","Planejamento","Marketing","Comercial","Operação"];let AF="Todos",SEL="coo";
+$('#cf').innerHTML=AREAS.map(a=>`<button aria-pressed="${a==='Todos'}" data-a="${a}">${a}<sup>${a==='Todos'?25:CARGOS.filter(c=>c.a===a).length}</sup></button>`).join(' ');
+const norm=t=>t.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const showC=id=>{SEL=id;const c=CARGOS.find(x=>x.id===id);$$('#cl button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===id));
+ $('#cp').innerHTML=`<span class="ar">${c.a}</span><h3>${c.n}</h3><p class="fr">${c.f}</p><div class="meta"><span>responde a <b>${c.pai}</b></span><span>nasce na <b>etapa ${c.et}</b></span><span>chame com <code>${c.cmd}</code></span></div><ul>${c.e.map(x=>`<li>${x}</li>`).join('')}</ul>`};
+const listC=()=>{const q=norm($('#cq').value);const L=CARGOS.filter(c=>(AF==='Todos'||c.a===AF)&&(!q||norm(c.n+' '+c.f+' '+c.e.join(' ')).includes(q)));
+ $('#cl').innerHTML=L.length?L.map(c=>`<button data-id="${c.id}" aria-pressed="${c.id===SEL}"><small>${c.a}</small>${c.n}</button>`).join(''):'<p class="small">Nenhum cargo com esse termo. E se faltar alguém, a sua empresa contrata.</p>';
+ $$('#cl button').forEach(b=>b.onclick=()=>showC(b.dataset.id))};
+$$('#cf button').forEach(b=>b.onclick=()=>{AF=b.dataset.a;$$('#cf button').forEach(x=>x.setAttribute('aria-pressed',x===b));listC()});
+$('#cq').addEventListener('input',listC);listC();showC('coo');
+/* ---------- PROMPT ---------- */
+const PR={"Vendas":"COO, monte a minha fila de follow-up desta semana. Liste as propostas sem resposta há mais de 5 dias, escreva um retorno para cada uma na minha voz e me traga tudo num lote para eu aprovar. Não envie nada sem o meu ok.","Conteúdo":"Social Media, planeje os posts desta semana para o meu cliente ideal. Um por dia útil, com gancho, roteiro e legenda. Me traga para aprovar antes de publicar.","Prospecção":"SDR Instagram, encontre 10 perfis com o sinal de compra do meu ICP e prepare a primeira mensagem de cada um, sem oferta. Quero aprovar o lote antes de enviar.","Caixa":"Financeiro, me mostre o caixa das próximas 4 semanas e diga se posso contratar uma ferramenta de R$ 150 por mês agora ou se é melhor esperar.","Planejamento":"Planejamento, a minha meta é fechar 4 clientes no mês que vem. Me diga se o plano cabe nas minhas horas, qual é o gargalo e o que eu faço primeiro."};
+const ps=$('#ps');ps.innerHTML=Object.keys(PR).map(k=>`<option>${k}</option>`).join('');
+const sp=()=>{$('#pt').textContent=PR[ps.value];$('#pok').textContent=''};ps.onchange=sp;sp();
+$('#pc').onclick=()=>{const t=PR[ps.value];(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>$('#pok').textContent='Copiado.').catch(()=>{$('#pok').textContent='Selecione o texto e copie.'})};
+/* ---------- FAQ ---------- */
+const FQ=[["Preciso saber programar?","Não. Você conversa com os cargos em português, no Claude. A instalação é guiada passo a passo."],["Os cargos agem sozinhos?","Não. Eles preparam o trabalho e esperam o seu sim para tudo o que sai da empresa: publicar, enviar mensagem, subir campanha, pagar. O que depende de você chega num lote único."],["Funciona no Claude gratuito?","Não. O produto usa skills e execução de código, que exigem o Claude Pro (cerca de US$ 20 por mês, cobrado pela Anthropic, à parte)."],["Quanto tempo leva?","Cerca de 1 hora por etapa, no seu ritmo. Cada etapa só libera a seguinte quando você aprova o documento dela."],["Serve para o meu nicho?","Serve para quem vende conhecimento: gestão, finanças, marketing, pessoas, carreira, jurídico, contábil. Em profissões regulamentadas, os cargos respeitam as regras do seu conselho sobre publicidade e promessa de resultado."],["Serve para quem já tem empresa?","Sim. Há uma trilha própria, que começa por um diagnóstico do que já existe em vez de criar do zero."],["Onde ficam os meus dados?","Na sua conta do Claude e em arquivos de texto da sua empresa, que você guarda onde quiser. Não há plataforma nossa no meio."],["Fico limitado aos 25 cargos?","Não. Se faltar uma especialidade, o próprio produto conduz a contratação de um agente ou de uma diretoria inteira: entende a vaga, escreve o cargo, testa em casos reais da sua empresa e só ativa com a sua aprovação."],["Preciso de outras ferramentas pagas?","Só do Claude Pro. O cargo de e-mail frio entrega as sequências prontas para uma ferramenta de envio, mas usá-la é opcional."],["O que é a caixa Operações no painel?","Uma plataforma de gestão opcional, para quem quer tirar os processos da planilha. Não faz parte deste pacote."],["Como funciona a garantia?","Você tem 7 dias a partir da compra para pedir o reembolso integral, sem precisar justificar."]];
+$('#fq').innerHTML=FQ.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+/* ---------- CHECKOUT ---------- */
+const CHECKOUT='https://pay.kiwify.com.br/JNCrcMi';
+$$('[data-checkout]').forEach(a=>{a.href=CHECKOUT;a.addEventListener('click',()=>{try{fbq('track','InitiateCheckout')}catch(e){}})});
 }</script>
 </body>
 </html>
