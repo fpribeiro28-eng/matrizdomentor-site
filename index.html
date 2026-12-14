@@ -46,7 +46,7 @@ p{margin:0 0 14px;max-width:64ch}a{color:inherit}
 
 <header class="top"><div class="wrap">
   <a class="brand" href="#">Matriz <i>do</i> Mentor</a>
-  <nav><a href="#dia">Um dia</a><a href="#decide">Quem decide</a><a href="#etapas">Etapas</a><a href="#cargos">Cargos</a><a href="#custo">Custo</a><a href="#faq">Dúvidas</a></nav>
+  <nav><a href="#metodo">Método</a><a href="#dia">Um dia</a><a href="#decide">Quem decide</a><a href="#etapas">Etapas</a><a href="#cargos">Cargos</a><a href="#custo">Custo</a><a href="#faq">Dúvidas</a></nav>
   <a class="btn" href="#preco">R$ 497</a>
 </div></header>
 
@@ -144,6 +144,93 @@ p{margin:0 0 14px;max-width:64ch}a{color:inherit}
     <div class="ba" id="ba" role="tabpanel" aria-live="polite"></div>
   </div>
 </div></section>
+
+<!-- METODO HGI -->
+<style>
+#metodo{background:var(--dk);color:#f3f3f3;border-top-color:var(--dk)}
+#metodo .lede{color:var(--dkm)}
+.hgi-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:40px;border:2px solid #f3f3f3}
+.hgi-col{appearance:none;text-align:left;background:transparent;color:#f3f3f3;border:0;border-right:2px solid #f3f3f3;padding:22px 20px 20px;cursor:pointer;font-family:var(--f);transition:background .25s}
+.hgi-col:last-child{border-right:0}
+.hgi-col .n{font:500 11px var(--m);letter-spacing:.12em;color:var(--dkm);text-transform:uppercase}
+.hgi-col h3{font-size:clamp(28px,3.4vw,44px);margin:8px 0 6px}
+.hgi-col p{margin:0;font-size:15px;color:#cfcfcf}
+.hgi-col .fq{display:inline-block;margin-top:12px;font:500 11px var(--m);letter-spacing:.08em;border:1px solid #555;padding:4px 8px;color:#bdbdbd}
+.hgi-col[aria-pressed=true]{background:var(--red)}
+.hgi-col[aria-pressed=true] p,.hgi-col[aria-pressed=true] .n,.hgi-col[aria-pressed=true] .fq{color:#fff;border-color:#fff}
+.hgi-panel{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;border:2px solid #f3f3f3;border-top:0;padding:26px}
+.hgi-panel h4{font:500 12px var(--m);letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:0 0 12px}
+.hgi-chips{display:flex;flex-wrap:wrap;gap:8px}
+.hgi-chips span{font:600 14px var(--f);padding:8px 12px;border:1.5px solid #444;color:#9b9b9b;border-radius:999px;transition:all .3s}
+.hgi-chips span.on{background:#f3f3f3;color:#0d0d0d;border-color:#f3f3f3}
+.hgi-rit{font-size:17px;line-height:1.5;color:#e6e6e6;margin:0}
+.hgi-rit b{color:#fff}
+.hgi-flow{margin-top:56px}
+.hgi-flow h3{font-size:clamp(24px,2.6vw,34px)}
+.hgi-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.hgi-step{border:2px solid #444;padding:18px;opacity:.35;transition:opacity .45s,border-color .45s,transform .45s}
+.hgi-step.on{opacity:1;border-color:var(--red);transform:translateY(-4px)}
+.hgi-step .c{font:500 11px var(--m);letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.hgi-step b{display:block;font-size:17px;margin:8px 0 6px}
+.hgi-step p{margin:0;font-size:14px;color:#cfcfcf}
+.hgi-foot{margin-top:28px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.hgi-foot .small{color:var(--dkm)}
+@media(max-width:860px){.hgi-cols{grid-template-columns:repeat(2,minmax(0,1fr))}.hgi-col:nth-child(2){border-right:0}.hgi-col:nth-child(-n+2){border-bottom:2px solid #f3f3f3}.hgi-panel{grid-template-columns:1fr}.hgi-steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.hgi-steps{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.hgi-step{transition:none}}
+</style>
+<section class="band" id="metodo"><div class="wrap">
+  <span class="kick">Método HGI · Habitus Gestão Integrada</span>
+  <h2>Quem planeja não é quem executa.<br>E quem executa <span class="r">não se cobra sozinho</span>.</h2>
+  <p class="lede">Consultor solo erra porque faz os quatro papéis ao mesmo tempo. A Matriz organiza os 25 cargos no método de gestão que a Habitus usa com empresas: cada cargo sabe quando entra, o que entrega e para quem presta contas.</p>
+
+  <div class="hgi-cols" role="group" aria-label="As quatro colunas do método">
+    <button class="hgi-col" data-k="rumo" aria-pressed="true"><span class="n">01 · Planejamento</span><h3>Rumo</h3><p>Aonde a empresa vai, para quem e com que meta.</p><span class="fq">A cada trimestre</span></button>
+    <button class="hgi-col" data-k="ritmo" aria-pressed="false"><span class="n">02 · Programação</span><h3>Ritmo</h3><p>O que acontece em cada semana do mês.</p><span class="fq">Todo mês e toda segunda</span></button>
+    <button class="hgi-col" data-k="rotina" aria-pressed="false"><span class="n">03 · Execução e controle</span><h3>Rotina</h3><p>O que foi feito hoje e o que o número mostra.</p><span class="fq">Todo dia</span></button>
+    <button class="hgi-col" data-k="regua" aria-pressed="false"><span class="n">04 · Governança</span><h3>Régua</h3><p>Quem cobra, quem decide e quando corrigir a rota.</p><span class="fq">Toda sexta</span></button>
+  </div>
+  <div class="hgi-panel" aria-live="polite">
+    <div><h4>Cargos que entram aqui</h4><div class="hgi-chips" id="hgiChips"></div></div>
+    <div><h4>O ritual</h4><p class="hgi-rit" id="hgiRit"></p></div>
+  </div>
+
+  <div class="hgi-flow">
+    <span class="kick">Um pedido atravessando a empresa</span>
+    <h3>"Quero fechar 3 clientes novos em janeiro."</h3>
+    <div class="hgi-steps" id="hgiSteps">
+      <div class="hgi-step"><span class="c">Rumo</span><b>Planejamento e Diretor Comercial</b><p>Conferem se a meta cabe: quantas conversas, quantas propostas, quanto de verba.</p></div>
+      <div class="hgi-step"><span class="c">Ritmo</span><b>COO e Processo de Vendas</b><p>Quebram a meta em semanas: 10 conversas novas por semana e a cadência de cada uma.</p></div>
+      <div class="hgi-step"><span class="c">Rotina</span><b>SDRs e Escudeiro</b><p>Os SDRs preparam as mensagens, você aprova. O Escudeiro mede o funil todo dia.</p></div>
+      <div class="hgi-step"><span class="c">Régua</span><b>COO, CMO e Diretor Comercial</b><p>Na sexta, cada um responde pelo seu número. Se a meta saiu do trilho, a rota muda na hora.</p></div>
+    </div>
+    <div class="hgi-foot"><button class="btn ghost" id="hgiPlay" style="color:#fff;border-color:#fff">Ver de novo</button><span class="small">O mesmo método que a Habitus aplica em diagnósticos de empresas, agora rodando dentro do seu Claude.</span></div>
+  </div>
+</div></section>
+<script>
+(function(){
+const D={
+ rumo:{c:["CEO","Planejamento Estratégico","ICP","Produto","Branding","Inteligência Competitiva","Tom de Voz"],r:"<b>Revisão do Rumo, uma vez por trimestre.</b> O CEO e o Planejamento fecham meta, cliente ideal, oferta e preço. Tudo o que a empresa faz depois mira nisso."},
+ ritmo:{c:["COO","Comunicação","Processo de Vendas","Agência de Performance","Financeiro","Processos"],r:"<b>Programação do mês e da semana.</b> O COO transforma o Rumo em agenda: o calendário de conteúdo, as cadências de venda, a verba de mídia e o caixa previsto de cada semana."},
+ rotina:{c:["Copy","Social Media","Vídeos","SDR Instagram","SDR LinkedIn","Cold E-mail","Escudeiro Comercial","Entrega","Parcerias","Infoprodutos"],r:"<b>Execução e controle, todo dia.</b> Os especialistas preparam o trabalho e você aprova com um clique. O Escudeiro registra tudo e acende o alerta quando um número escorrega."},
+ regua:{c:["CEO","COO","CMO","Diretor Comercial"],r:"<b>Reunião da Régua, toda sexta.</b> A diretoria olha o placar, cada diretor responde pelo seu número, as decisões ficam registradas com motivo e prazo. Você lê a ata no celular."}
+};
+const ALL=["CEO","COO","Planejamento Estratégico","ICP","Produto","Branding","Inteligência Competitiva","Tom de Voz","Financeiro","Processos","CMO","Comunicação","Agência de Performance","Copy","Social Media","Vídeos","Diretor Comercial","Processo de Vendas","SDR Instagram","SDR LinkedIn","Cold E-mail","Escudeiro Comercial","Entrega","Parcerias","Infoprodutos"];
+const chips=document.getElementById('hgiChips'),rit=document.getElementById('hgiRit');
+chips.innerHTML=ALL.map(n=>'<span>'+n+'</span>').join('');
+const cols=[...document.querySelectorAll('.hgi-col')];
+function show(k){cols.forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
+ [...chips.children].forEach(s=>s.classList.toggle('on',D[k].c.includes(s.textContent)));rit.innerHTML=D[k].r;}
+cols.forEach(b=>b.addEventListener('click',()=>show(b.dataset.k)));show('rumo');
+const steps=[...document.querySelectorAll('.hgi-step')];let t=[];
+function play(){t.forEach(clearTimeout);t=[];steps.forEach(s=>s.classList.remove('on'));
+ const keys=['rumo','ritmo','rotina','regua'];
+ steps.forEach((s,i)=>t.push(setTimeout(()=>{s.classList.add('on');show(keys[i]);},300+i*1400)));}
+document.getElementById('hgiPlay').addEventListener('click',play);
+const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){play();io.disconnect();}},{threshold:.35});
+io.observe(document.getElementById('hgiSteps'));
+})();
+</script>
 
 <!-- DAY SIM -->
 <style>
