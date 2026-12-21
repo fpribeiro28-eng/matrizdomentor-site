@@ -70,7 +70,7 @@ footer{text-align:center;font-size:12px;color:var(--mut);padding:0 24px 32px}
   <div class="wrap">
     <p class="kicker">Diagnóstico · 1 minuto</p>
     <h1>Quantos papéis você <em>acumula</em> na sua consultoria?</h1>
-    <p class="lead">Responda 3 perguntas rápidas. Em seguida, a Clara, assistente da Matriz do Mentor, te chama no WhatsApp com o próximo passo.</p>
+    <p class="lead">Responda 3 perguntas rápidas e veja como a Matriz assume esses papéis por você. A Clara, assistente da Matriz do Mentor, também te chama no WhatsApp para tirar dúvidas.</p>
   </div>
 </section>
 
@@ -119,7 +119,7 @@ footer{text-align:center;font-size:12px;color:var(--mut);padding:0 24px 32px}
         <div class="phone"><span class="ddi">🇧🇷 +55</span><input id="phone" name="phone" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="DDD + número" required></div>
         <p class="hint">Ex.: 19 99999-9999</p>
       </div>
-      <button class="btn" id="go" type="submit">Enviar e falar com a Clara</button>
+      <button class="btn" id="go" type="submit">Enviar e ver a Matriz</button>
       <p class="err" id="err" role="alert"></p>
       <p class="priv">Seus dados são usados só para a Matriz do Mentor falar com você sobre o diagnóstico. Nada de spam.</p>
     </fieldset>
@@ -127,8 +127,8 @@ footer{text-align:center;font-size:12px;color:var(--mut);padding:0 24px 32px}
 
   <div class="done hidden" id="done">
     <h2>Pronto, recebemos!</h2>
-    <p>Em alguns minutos a Clara, assistente da Matriz do Mentor, vai te chamar no WhatsApp.</p>
-    <a href="/?utm_source=meta&utm_medium=pagina_diagnostico&utm_campaign=diagnostico">Enquanto isso, conheça a Matriz</a>
+    <p>Estamos te levando para a página da Matriz. A Clara também vai te chamar no WhatsApp para tirar dúvidas.</p>
+    <a id="go-venda" href="/?utm_source=meta&utm_medium=pagina_diagnostico&utm_campaign=diagnostico#preco">Ver a Matriz e o preço</a>
   </div>
 </main>
 
@@ -204,9 +204,10 @@ footer{text-align:center;font-size:12px;color:var(--mut);padding:0 24px 32px}
       f.classList.add('hidden');
       document.getElementById('done').classList.remove('hidden');
       document.getElementById('card').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(function(){ location.href = document.getElementById('go-venda').href; }, 1800);
     }).catch(function(x){
       err.textContent = 'Não conseguimos enviar agora (' + x.message + '). Tente de novo em instantes.';
-      btn.disabled = false; btn.textContent = 'Enviar e falar com a Clara';
+      btn.disabled = false; btn.textContent = 'Enviar e ver a Matriz';
     });
   });
 })();
