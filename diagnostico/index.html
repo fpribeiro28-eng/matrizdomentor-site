@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnóstico · Matriz do Mentor</title>
+<meta name="description" content="3 perguntas rápidas sobre a sua consultoria ou mentoria. Em seguida, a Clara te chama no WhatsApp.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+<!-- Meta Pixel (mesmo pixel do site) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1815192942894942');
+fbq('track','PageView');
+</script>
+
+<style>
+:root{--bg:#fff;--ink:#0d0d0d;--mut:#5d5d5d;--soft:#f2f2f0;--off:#d6d6d3;--red:#e4002b;--ok:#13824a;--dk:#0d0d0d;--dk2:#1b1b1b;--dkm:#9b9b9b;--f:Archivo,system-ui,sans-serif;--m:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--f);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+.top{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--off)}
+.logo{font-weight:800;font-size:17px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.logo span{color:var(--red)}
+.hero{background:var(--dk);color:#f3f3f3;padding:48px 24px 56px}
+.wrap{max-width:620px;margin:0 auto}
+.kicker{font-family:var(--m);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+h1{font-weight:900;font-size:clamp(32px,6vw,48px);line-height:1.02;letter-spacing:-.025em}
+h1 em{font-style:normal;color:var(--red)}
+.lead{margin-top:16px;font-size:17px;line-height:1.5;color:#cfcfcf}
+.card{background:#fff;color:var(--ink);max-width:620px;margin:-28px auto 48px;padding:28px 24px;border:1px solid var(--ink);position:relative}
+.step{font-family:var(--m);font-size:12px;color:var(--mut);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.q{font-weight:700;font-size:19px;line-height:1.3;margin-bottom:12px}
+fieldset{border:0;margin-bottom:26px}
+.opts{display:grid;gap:8px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt label{display:block;padding:14px 16px;border:1px solid var(--off);font-size:16px;cursor:pointer;transition:border-color .15s,background .15s}
+.opt label:hover{border-color:var(--ink)}
+.opt input:checked+label{border-color:var(--ink);background:var(--ink);color:#fff;font-weight:600}
+.opt input:focus-visible+label{outline:2px solid var(--red);outline-offset:2px}
+.hidden{display:none}
+.field{margin-bottom:14px}
+.field label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+.field input{width:100%;padding:13px 14px;border:1px solid var(--off);font:inherit;font-size:16px;border-radius:0}
+.field input:focus{outline:none;border-color:var(--ink)}
+.phone{display:flex}
+.phone .ddi{padding:13px 12px;border:1px solid var(--off);border-right:0;background:var(--soft);font-size:16px;white-space:nowrap}
+.hint{font-size:13px;color:var(--mut);margin-top:6px}
+.btn{width:100%;margin-top:10px;padding:16px;border:0;background:var(--red);color:#fff;font:inherit;font-weight:800;font-size:17px;cursor:pointer;border-radius:2px}
+.btn:disabled{opacity:.6;cursor:wait}
+.err{color:var(--red);font-size:14px;margin-top:10px;min-height:1em}
+.priv{font-size:12px;color:var(--mut);margin-top:14px;line-height:1.5}
+.done{text-align:center;padding:16px 0}
+.done h2{font-weight:900;font-size:28px;letter-spacing:-.02em;margin-bottom:10px}
+.done p{font-size:16px;line-height:1.5;color:var(--mut);margin-bottom:20px}
+.done a{display:inline-block;padding:14px 22px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700}
+footer{text-align:center;font-size:12px;color:var(--mut);padding:0 24px 32px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="/">Matriz <span>do</span> Mentor</a>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Diagnóstico · 1 minuto</p>
+    <h1>Quantos papéis você <em>acumula</em> na sua consultoria?</h1>
+    <p class="lead">Responda 3 perguntas rápidas. Em seguida, a Clara, assistente da Matriz do Mentor, te chama no WhatsApp com o próximo passo.</p>
+  </div>
+</section>
+
+<main class="card" id="card">
+  <form id="f" novalidate>
+    <fieldset>
+      <p class="step">Pergunta 1 de 3</p>
+      <p class="q">Você já atende clientes na sua consultoria ou mentoria?</p>
+      <div class="opts">
+        <div class="opt"><input type="radio" name="atende_clientes" id="a1" value="Sim"><label for="a1">Sim</label></div>
+        <div class="opt"><input type="radio" name="atende_clientes" id="a2" value="Ainda não"><label for="a2">Ainda não</label></div>
+      </div>
+    </fieldset>
+
+    <fieldset id="fs-quantos" class="hidden">
+      <p class="step">Pergunta 2 de 3</p>
+      <p class="q">Quantos clientes você atende hoje?</p>
+      <div class="opts">
+        <div class="opt"><input type="radio" name="quantos_clientes" id="q1" value="1 a 3"><label for="q1">1 a 3</label></div>
+        <div class="opt"><input type="radio" name="quantos_clientes" id="q2" value="4 ou mais"><label for="q2">4 ou mais</label></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <p class="step" id="step-papeis">Pergunta 3 de 3</p>
+      <p class="q">Quem cuida hoje de vendas, marketing, financeiro, entrega e planejamento?</p>
+      <div class="opts">
+        <div class="opt"><input type="radio" name="quem_cuida" id="c1" value="Eu, sozinho(a), dos 5 papéis"><label for="c1">Eu, sozinho(a), dos 5 papéis</label></div>
+        <div class="opt"><input type="radio" name="quem_cuida" id="c2" value="Tenho ajuda em parte deles"><label for="c2">Tenho ajuda em parte deles</label></div>
+        <div class="opt"><input type="radio" name="quem_cuida" id="c3" value="Tenho equipe para a maioria"><label for="c3">Tenho equipe para a maioria</label></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <p class="step">Para onde a Clara te chama</p>
+      <div class="field">
+        <label for="name">Nome</label>
+        <input id="name" name="name" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+      </div>
+      <div class="field">
+        <label for="phone">WhatsApp</label>
+        <div class="phone"><span class="ddi">🇧🇷 +55</span><input id="phone" name="phone" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="DDD + número" required></div>
+        <p class="hint">Ex.: 19 99999-9999</p>
+      </div>
+      <button class="btn" id="go" type="submit">Enviar e falar com a Clara</button>
+      <p class="err" id="err" role="alert"></p>
+      <p class="priv">Seus dados são usados só para a Matriz do Mentor falar com você sobre o diagnóstico. Nada de spam.</p>
+    </fieldset>
+  </form>
+
+  <div class="done hidden" id="done">
+    <h2>Pronto, recebemos!</h2>
+    <p>Em alguns minutos a Clara, assistente da Matriz do Mentor, vai te chamar no WhatsApp.</p>
+    <a href="/?utm_source=meta&utm_medium=pagina_diagnostico&utm_campaign=diagnostico">Enquanto isso, conheça a Matriz</a>
+  </div>
+</main>
+
+<footer>© 2026 Matriz do Mentor</footer>
+
+<script>
+(function(){
+  // Formulário "Diagnóstico da Matriz do Mentor" no CRM (Habitus Finance).
+  var FORM_ID = '726e8353-4017-4607-9fd2-dbe5c09438df';
+  var ENDPOINT = 'https://cvanwvoddchatcdstwry.supabase.co/functions/v1/crm-webform-submit';
+
+  var f = document.getElementById('f');
+  var err = document.getElementById('err');
+  var btn = document.getElementById('go');
+  var fsQ = document.getElementById('fs-quantos');
+  var stepP = document.getElementById('step-papeis');
+
+  function val(n){ var el = f.querySelector('input[name="'+n+'"]:checked'); return el ? el.value : ''; }
+
+  f.querySelectorAll('input[name="atende_clientes"]').forEach(function(r){
+    r.addEventListener('change', function(){
+      var sim = val('atende_clientes') === 'Sim';
+      fsQ.classList.toggle('hidden', !sim);
+      stepP.textContent = sim ? 'Pergunta 3 de 3' : 'Pergunta 2 de 2';
+      if (!sim) f.querySelectorAll('input[name="quantos_clientes"]').forEach(function(x){ x.checked = false; });
+    });
+  });
+
+  // Telefone sempre no formato +55DDDNUMERO (o envio da Clara recusa número sem o "+").
+  function phoneE164(raw){
+    var d = (raw || '').replace(/\D/g, '').replace(/^0+/, '');
+    if (d.indexOf('55') === 0 && (d.length === 12 || d.length === 13)) d = d.slice(2);
+    if (d.length !== 10 && d.length !== 11) return null;
+    return '+55' + d;
+  }
+
+  function cookie(n){ var m = document.cookie.match(new RegExp('(?:^|; )' + n + '=([^;]*)')); return m ? decodeURIComponent(m[1]) : ''; }
+
+  function tracking(){
+    var p = new URLSearchParams(location.search), t = { landing_page: location.origin + location.pathname };
+    ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){ if (p.get(k)) t[k] = p.get(k); });
+    var fbp = cookie('_fbp'); if (fbp) t.fbp = fbp;
+    var fbc = cookie('_fbc') || (p.get('fbclid') ? 'fb.1.' + Date.now() + '.' + p.get('fbclid') : '');
+    if (fbc) t.fbc = fbc;
+    if (document.referrer) t.referrer = document.referrer;
+    return t;
+  }
+
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    err.textContent = '';
+    var atende = val('atende_clientes'), quantos = val('quantos_clientes'), quem = val('quem_cuida');
+    var name = f.name.value.trim(), email = f.email.value.trim(), phone = phoneE164(f.phone.value);
+    if (!atende) return err.textContent = 'Responda se você já atende clientes.';
+    if (atende === 'Sim' && !quantos) return err.textContent = 'Diga quantos clientes você atende hoje.';
+    if (!quem) return err.textContent = 'Diga quem cuida hoje dos 5 papéis.';
+    if (!name) return err.textContent = 'Preencha seu nome.';
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return err.textContent = 'Confira seu e-mail.';
+    if (!phone) return err.textContent = 'Confira o WhatsApp: DDD + número, ex.: 19 99999-9999.';
+
+    var custom = { atende_clientes: atende, quem_cuida: quem };
+    if (quantos) custom.quantos_clientes = quantos;
+
+    btn.disabled = true; btn.textContent = 'Enviando...';
+    fetch(ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ form_id: FORM_ID, name: name, email: email, phone: phone, custom_fields: custom, tracking_data: tracking() })
+    }).then(function(r){
+      return r.json().catch(function(){ return {}; }).then(function(j){ if (!r.ok) throw new Error(j.error || ('Erro ' + r.status)); return j; });
+    }).then(function(){
+      try { fbq('track', 'Lead', { content_name: 'Diagnóstico Matriz' }); } catch(_) {}
+      f.classList.add('hidden');
+      document.getElementById('done').classList.remove('hidden');
+      document.getElementById('card').scrollIntoView({ behavior: 'smooth' });
+    }).catch(function(x){
+      err.textContent = 'Não conseguimos enviar agora (' + x.message + '). Tente de novo em instantes.';
+      btn.disabled = false; btn.textContent = 'Enviar e falar com a Clara';
+    });
+  });
+})();
+</script>
+</body>
+</html>
